@@ -1,0 +1,529 @@
+{
+  "schemaVersion": 1,
+  "scope": "Reviewed website source, tests, optimized public artwork/licenses and generated static pages only",
+  "excludes": [
+    "Unity/game source",
+    "Backend",
+    "private audits/TestResults",
+    "native registrations/signing keys",
+    "source Git configuration/history"
+  ],
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "5b87532ea5ae93316eb1e7cb21946863f104bcc40c6a1317f211eefd12a90e8a",
+      "bytes": 706,
+      "source": "PublicSite/standalone/ci.yml"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "ba71de48dde74fc6accf165f951e7cc06088403dd30649aa43d575f2abb93203",
+      "bytes": 89,
+      "source": "PublicSite/standalone/gitignore"
+    },
+    {
+      "path": "DEPLOYMENT.md",
+      "sha256": "917732ad1e34f8e8f39e5412ce426d9ba3dd229f8345aac1523d7724544d1813",
+      "bytes": 4354,
+      "source": "PublicSite/standalone/DEPLOYMENT.md"
+    },
+    {
+      "path": "PublicSite/README.md",
+      "sha256": "55a0435684f138cb5d2ece032858d646ed42344d88894ebfdffbcfc535f4947c",
+      "bytes": 1155,
+      "source": "PublicSite/standalone/site-readme.md"
+    },
+    {
+      "path": "PublicSite/assets/LilitaOne-Regular.ttf",
+      "sha256": "f5b641c45c69d772ee4eda687bc9fda411d5cad6b0b45371491da4580cbc8d59",
+      "bytes": 28092,
+      "source": "PublicSite/assets/LilitaOne-Regular.ttf"
+    },
+    {
+      "path": "PublicSite/assets/NotoSansArabic-Bold.ttf",
+      "sha256": "ed2711b387750ae991b6a980b8dd16fdd65e6702b97e9f52adf3a8edf09ef4df",
+      "bytes": 248468,
+      "source": "PublicSite/assets/NotoSansArabic-Bold.ttf"
+    },
+    {
+      "path": "PublicSite/assets/garden.webp",
+      "sha256": "8909e875353207ac9c4b20ea4808bef2ad2120d44effde8bdfa4f086658f6613",
+      "bytes": 271146,
+      "source": "PublicSite/assets/garden.webp"
+    },
+    {
+      "path": "PublicSite/assets/gem-leaf.webp",
+      "sha256": "7235bbc23e25e2210cb9d543a0122c8b75fb8b00c14c038dfd6ba8525f904dd1",
+      "bytes": 3860,
+      "source": "PublicSite/assets/gem-leaf.webp"
+    },
+    {
+      "path": "PublicSite/assets/gem-star.webp",
+      "sha256": "391378041eeb14f6e610d32d5f970421f94aeab002ec368c1eaa214262a53815",
+      "bytes": 3140,
+      "source": "PublicSite/assets/gem-star.webp"
+    },
+    {
+      "path": "PublicSite/assets/heart.webp",
+      "sha256": "52a9462fe81d86343c04ba8cc857b6ac406021ec81144a62f00c7fdeb112cad0",
+      "bytes": 2860,
+      "source": "PublicSite/assets/heart.webp"
+    },
+    {
+      "path": "PublicSite/assets/licenses/LilitaOne-LICENSE.txt",
+      "sha256": "255d5debbb80eb2ea762644311f266a279e8778f00156655a516e2b7781a63e1",
+      "bytes": 4392,
+      "source": "PublicSite/assets/licenses/LilitaOne-LICENSE.txt"
+    },
+    {
+      "path": "PublicSite/assets/licenses/NotoSansArabic-LICENSE.txt",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "bytes": 4377,
+      "source": "PublicSite/assets/licenses/NotoSansArabic-LICENSE.txt"
+    },
+    {
+      "path": "PublicSite/assets/licenses/com.unity.2d.sprite-LICENSE.txt",
+      "sha256": "0a17bbd475505efe813bf30e6a613fa5dbc9935edcdcf4ce7c37d521382a839d",
+      "bytes": 440,
+      "source": "PublicSite/assets/licenses/com.unity.2d.sprite-LICENSE.txt"
+    },
+    {
+      "path": "PublicSite/assets/licenses/com.unity.nuget.newtonsoft-json-LICENSE.txt",
+      "sha256": "a5177bfecfea04d225e4a26a631db86721a03b4080350867847e71dc26b44f85",
+      "bytes": 481,
+      "source": "PublicSite/assets/licenses/com.unity.nuget.newtonsoft-json-LICENSE.txt"
+    },
+    {
+      "path": "PublicSite/assets/licenses/com.unity.nuget.newtonsoft-json-Third-Party-Notices.txt",
+      "sha256": "f07d2ea4af53fd1c9800b345bb4fbfa3ab0181d8c87625d6c265cd65142df097",
+      "bytes": 4719,
+      "source": "PublicSite/assets/licenses/com.unity.nuget.newtonsoft-json-Third-Party-Notices.txt"
+    },
+    {
+      "path": "PublicSite/assets/licenses/com.unity.services.authentication-LICENSE.txt",
+      "sha256": "3fc2121cb513394f8fe3cfc56956b5cd1a647d7d03d0f38880304e254ee1106e",
+      "bytes": 515,
+      "source": "PublicSite/assets/licenses/com.unity.services.authentication-LICENSE.txt"
+    },
+    {
+      "path": "PublicSite/assets/licenses/com.unity.services.authentication-Third-Party-Notices.txt",
+      "sha256": "b784d8059bdca4d04d4a1171030330a9244a4e7d03c56879e868c6a7f466af18",
+      "bytes": 2871,
+      "source": "PublicSite/assets/licenses/com.unity.services.authentication-Third-Party-Notices.txt"
+    },
+    {
+      "path": "PublicSite/assets/licenses/com.unity.services.core-LICENSE.txt",
+      "sha256": "4d420941694555cbb3309715dd852d78f18daea5e5a758f39433d7070ffefb62",
+      "bytes": 505,
+      "source": "PublicSite/assets/licenses/com.unity.services.core-LICENSE.txt"
+    },
+    {
+      "path": "PublicSite/assets/licenses/com.unity.services.friends-LICENSE.txt",
+      "sha256": "204818178403215c05ae666e4e64c98dca5271eb690f9eb4da469a356a3a50cf",
+      "bytes": 540,
+      "source": "PublicSite/assets/licenses/com.unity.services.friends-LICENSE.txt"
+    },
+    {
+      "path": "PublicSite/assets/licenses/com.unity.services.friends-Third-Party-Notices.txt",
+      "sha256": "c77a1f46afc4e449aa840ee2fcf7eb90167b12604bc30bbe63b7f8c8cf78e979",
+      "bytes": 4380,
+      "source": "PublicSite/assets/licenses/com.unity.services.friends-Third-Party-Notices.txt"
+    },
+    {
+      "path": "PublicSite/assets/licenses/com.unity.services.leaderboards-LICENSE.txt",
+      "sha256": "489d8e0ac526d858af058c97ff5ad434a8a7d8ae5664aa6f386fa1730c640b41",
+      "bytes": 457,
+      "source": "PublicSite/assets/licenses/com.unity.services.leaderboards-LICENSE.txt"
+    },
+    {
+      "path": "PublicSite/assets/licenses/com.unity.services.wire-LICENSE.txt",
+      "sha256": "e488cf7084c094613e70ade7a4bf3f1f309ad29c6391c88aa265dcd45be39033",
+      "bytes": 510,
+      "source": "PublicSite/assets/licenses/com.unity.services.wire-LICENSE.txt"
+    },
+    {
+      "path": "PublicSite/assets/licenses/com.unity.services.wire-Third-Party-Notices.txt",
+      "sha256": "2dfe4f3de7987f1926ba050166479054d66f49cf8bccfa47992a3abe0f84fb0a",
+      "bytes": 2133,
+      "source": "PublicSite/assets/licenses/com.unity.services.wire-Third-Party-Notices.txt"
+    },
+    {
+      "path": "PublicSite/assets/licenses/com.unity.ugui-LICENSE.txt",
+      "sha256": "3f8833f9736c0b5db5076663ba5abb0a33606712fa9128456ac834fc9d43fdd6",
+      "bytes": 431,
+      "source": "PublicSite/assets/licenses/com.unity.ugui-LICENSE.txt"
+    },
+    {
+      "path": "PublicSite/assets/logo.webp",
+      "sha256": "fe8add8974f7df4b48555f1163e9b1ac7d5f16488080de6465cda828593007b2",
+      "bytes": 81998,
+      "source": "PublicSite/assets/logo.webp"
+    },
+    {
+      "path": "PublicSite/assets/mascot.webp",
+      "sha256": "216c8571f2df7015d7b3410d1241266a086b4955dc47c2ea307bef8ccd4cde16",
+      "bytes": 48616,
+      "source": "PublicSite/assets/mascot.webp"
+    },
+    {
+      "path": "PublicSite/assets/provenance.json",
+      "sha256": "aa2ce2fc3629953640c7814e652b13dcef0c7f4a43bdeb7a52de85752c63e6b4",
+      "bytes": 1658,
+      "source": "PublicSite/assets/provenance.json"
+    },
+    {
+      "path": "PublicSite/content/firebase-rankings.json",
+      "sha256": "81d89a9c8285efe2ddb24d54096d7b1622606ab3007bbbcdce15b713d4b68bca",
+      "bytes": 49385,
+      "source": "PublicSite/content/firebase-rankings.json"
+    },
+    {
+      "path": "PublicSite/content/legal-content.json",
+      "sha256": "911148aa58d35cc050f9ff7db7a0f531e3c6bce9e2c58e9525f8e5acf0081100",
+      "bytes": 66574,
+      "source": "PublicSite/content/legal-content.json"
+    },
+    {
+      "path": "PublicSite/generated/build-report.json",
+      "sha256": "bc6b47d91b3d0f8887ff19c9e55b0ac0ab8599fb3e174b6444edf35bb59cea70",
+      "bytes": 224,
+      "source": "PublicSite/generated/build-report.json"
+    },
+    {
+      "path": "PublicSite/generated/legal-documents.json",
+      "sha256": "ab678c6c211699f0cf9ed8dd8be0885dfbb139537824ef201eb2aac7f32d25d5",
+      "bytes": 65262,
+      "source": "PublicSite/generated/legal-documents.json"
+    },
+    {
+      "path": "PublicSite/generated/public-links.json",
+      "sha256": "85740db1ad9e52d000c1c186b3e6d294fe1fae2429b8323075ed23cb529e97c7",
+      "bytes": 1505,
+      "source": "PublicSite/generated/public-links.json"
+    },
+    {
+      "path": "PublicSite/publisher.firebase-template.json",
+      "sha256": "f0721890a74ff70b24250f92f7a1f8786e08b9dc542019be0410cd0b606b20c8",
+      "bytes": 1989,
+      "source": "PublicSite/publisher.firebase-template.json"
+    },
+    {
+      "path": "PublicSite/publisher.json",
+      "sha256": "0e30f09218f4c89641a4e857a4392870e6b40bf91cd08e418f3348a5e9a0c02d",
+      "bytes": 3916,
+      "source": "PublicSite/publisher.json"
+    },
+    {
+      "path": "PublicSite/site.css",
+      "sha256": "d165c224516872fc438d33a8965fb0b7535560e3b8bfe2fed5ca2dffda5b0b0e",
+      "bytes": 12851,
+      "source": "PublicSite/site.css"
+    },
+    {
+      "path": "PublicSite/tests/test_build_public_site.py",
+      "sha256": "9ff93c82a9be821a2b9cbeaae60061d48b7f600fb7b25ec23e32f9965d9ccc7c",
+      "bytes": 36912,
+      "source": "PublicSite/tests/test_build_public_site.py"
+    },
+    {
+      "path": "PublicSite/tests/test_firebase_profile.py",
+      "sha256": "70c9e5eebc13c90ae9084aac9d1531bbee41f825ecf546f1beb6a9ca1156be85",
+      "bytes": 24306,
+      "source": "PublicSite/tests/test_firebase_profile.py"
+    },
+    {
+      "path": "PublicSite/tests/test_retention_modes.py",
+      "sha256": "63005d48feb88d62c5a85780a39cf82dabce9fc7f5a48f1fc7268ad886c7b652",
+      "bytes": 16175,
+      "source": "PublicSite/tests/test_retention_modes.py"
+    },
+    {
+      "path": "PublicSite/tests/test_standalone_export.py",
+      "sha256": "dc44b81bb5e9cfb45b6b79c0a54a9e8c8c4ea9a896f15069622e9f0088802bc3",
+      "bytes": 9729,
+      "source": "PublicSite/standalone/test_standalone_export.py"
+    },
+    {
+      "path": "README.md",
+      "sha256": "dc822425e7de1a745fed3e439a1b80c6fee0ba8d30d853c5cb00b9acce59f894",
+      "bytes": 3976,
+      "source": "PublicSite/standalone/README.md"
+    },
+    {
+      "path": "Tools/build_public_site.py",
+      "sha256": "1e8bf5276ec54d6c2b87a38359cc722a748259868c583edb48a0353e47e3ff42",
+      "bytes": 48980,
+      "source": "Tools/build_public_site.py"
+    },
+    {
+      "path": "Tools/test_public_site.py",
+      "sha256": "48851b5ae820bed516d7867871bb6d24560190ec730eef21897695e947218d30",
+      "bytes": 578,
+      "source": "Tools/test_public_site.py"
+    },
+    {
+      "path": "Tools/verify_public_export.py",
+      "sha256": "b06c809d3c0511eda36e298c083aa27e4092e3a245a5b691287c3e211845daf6",
+      "bytes": 8486,
+      "source": "PublicSite/standalone/verify_public_export.py"
+    },
+    {
+      "path": "docs/.nojekyll",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/404.html",
+      "sha256": "4a30d4db595432d96cadb9fe3aa8269d2294e13a1540206b6a41c0cf654bd44a",
+      "bytes": 1342,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/_headers",
+      "sha256": "4b11829e23cb7d6cd615883d1742452e468e620f835209b8499045597da18cdc",
+      "bytes": 383,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/ar/account-deletion/index.html",
+      "sha256": "8446533f4e036314832711ec393267be67e107d74d3f2e744a2dab9c160b3423",
+      "bytes": 9306,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/ar/credits/index.html",
+      "sha256": "89e57fcb12415859fcde1a5844734f9d5f94969d66db822704e02236c798f358",
+      "bytes": 9696,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/ar/index.html",
+      "sha256": "cfa85a88e22a50188f3003257bf09bbb9a73141eadd99c245de1b58e68cca519",
+      "bytes": 7618,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/ar/privacy/index.html",
+      "sha256": "8bd3ed010ab5000c3039baf428665e333209b3c1ca49438a6e596357a47dcda9",
+      "bytes": 15184,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/ar/support/index.html",
+      "sha256": "626ee488ea211c57c155e4982666f10e918949bc3d730454eab3cd1eb3165550",
+      "bytes": 8376,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/ar/terms/index.html",
+      "sha256": "01060ec91922de84ce7be3296d3c64b7692f56e39409e0d100ba895fa77900a0",
+      "bytes": 11187,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/LilitaOne-Regular.ttf",
+      "sha256": "f5b641c45c69d772ee4eda687bc9fda411d5cad6b0b45371491da4580cbc8d59",
+      "bytes": 28092,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/NotoSansArabic-Bold.ttf",
+      "sha256": "ed2711b387750ae991b6a980b8dd16fdd65e6702b97e9f52adf3a8edf09ef4df",
+      "bytes": 248468,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/garden.webp",
+      "sha256": "8909e875353207ac9c4b20ea4808bef2ad2120d44effde8bdfa4f086658f6613",
+      "bytes": 271146,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/gem-leaf.webp",
+      "sha256": "7235bbc23e25e2210cb9d543a0122c8b75fb8b00c14c038dfd6ba8525f904dd1",
+      "bytes": 3860,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/gem-star.webp",
+      "sha256": "391378041eeb14f6e610d32d5f970421f94aeab002ec368c1eaa214262a53815",
+      "bytes": 3140,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/heart.webp",
+      "sha256": "52a9462fe81d86343c04ba8cc857b6ac406021ec81144a62f00c7fdeb112cad0",
+      "bytes": 2860,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/licenses/LilitaOne-LICENSE.txt",
+      "sha256": "255d5debbb80eb2ea762644311f266a279e8778f00156655a516e2b7781a63e1",
+      "bytes": 4392,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/licenses/NotoSansArabic-LICENSE.txt",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "bytes": 4377,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/licenses/com.unity.2d.sprite-LICENSE.txt",
+      "sha256": "0a17bbd475505efe813bf30e6a613fa5dbc9935edcdcf4ce7c37d521382a839d",
+      "bytes": 440,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/licenses/com.unity.nuget.newtonsoft-json-LICENSE.txt",
+      "sha256": "a5177bfecfea04d225e4a26a631db86721a03b4080350867847e71dc26b44f85",
+      "bytes": 481,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/licenses/com.unity.nuget.newtonsoft-json-Third-Party-Notices.txt",
+      "sha256": "f07d2ea4af53fd1c9800b345bb4fbfa3ab0181d8c87625d6c265cd65142df097",
+      "bytes": 4719,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/licenses/com.unity.services.authentication-LICENSE.txt",
+      "sha256": "3fc2121cb513394f8fe3cfc56956b5cd1a647d7d03d0f38880304e254ee1106e",
+      "bytes": 515,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/licenses/com.unity.services.authentication-Third-Party-Notices.txt",
+      "sha256": "b784d8059bdca4d04d4a1171030330a9244a4e7d03c56879e868c6a7f466af18",
+      "bytes": 2871,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/licenses/com.unity.services.core-LICENSE.txt",
+      "sha256": "4d420941694555cbb3309715dd852d78f18daea5e5a758f39433d7070ffefb62",
+      "bytes": 505,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/licenses/com.unity.services.friends-LICENSE.txt",
+      "sha256": "204818178403215c05ae666e4e64c98dca5271eb690f9eb4da469a356a3a50cf",
+      "bytes": 540,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/licenses/com.unity.services.friends-Third-Party-Notices.txt",
+      "sha256": "c77a1f46afc4e449aa840ee2fcf7eb90167b12604bc30bbe63b7f8c8cf78e979",
+      "bytes": 4380,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/licenses/com.unity.services.leaderboards-LICENSE.txt",
+      "sha256": "489d8e0ac526d858af058c97ff5ad434a8a7d8ae5664aa6f386fa1730c640b41",
+      "bytes": 457,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/licenses/com.unity.services.wire-LICENSE.txt",
+      "sha256": "e488cf7084c094613e70ade7a4bf3f1f309ad29c6391c88aa265dcd45be39033",
+      "bytes": 510,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/licenses/com.unity.services.wire-Third-Party-Notices.txt",
+      "sha256": "2dfe4f3de7987f1926ba050166479054d66f49cf8bccfa47992a3abe0f84fb0a",
+      "bytes": 2133,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/licenses/com.unity.ugui-LICENSE.txt",
+      "sha256": "3f8833f9736c0b5db5076663ba5abb0a33606712fa9128456ac834fc9d43fdd6",
+      "bytes": 431,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/logo.webp",
+      "sha256": "fe8add8974f7df4b48555f1163e9b1ac7d5f16488080de6465cda828593007b2",
+      "bytes": 81998,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/mascot.webp",
+      "sha256": "216c8571f2df7015d7b3410d1241266a086b4955dc47c2ea307bef8ccd4cde16",
+      "bytes": 48616,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/provenance.json",
+      "sha256": "aa2ce2fc3629953640c7814e652b13dcef0c7f4a43bdeb7a52de85752c63e6b4",
+      "bytes": 1658,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/assets/site.css",
+      "sha256": "d165c224516872fc438d33a8965fb0b7535560e3b8bfe2fed5ca2dffda5b0b0e",
+      "bytes": 12851,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/en/account-deletion/index.html",
+      "sha256": "813a20e63fb3e75c1857cfa38e6360eeb3fa4ea43899baf68e3cd664f9b20970",
+      "bytes": 7064,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/en/credits/index.html",
+      "sha256": "deb77b68e1f4e9c42948213fa64efa29f3a7c62122e8ca8aa5cdc570c4717ab4",
+      "bytes": 8064,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/en/index.html",
+      "sha256": "0d12da8b5a960d0e72147049dc5a6f6f89272d6583b82e69e492632009c31b45",
+      "bytes": 6179,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/en/privacy/index.html",
+      "sha256": "a375ca37fd9d655454ce294484ecece8f748f34479a43d597ed4cbdac059298e",
+      "bytes": 11214,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/en/support/index.html",
+      "sha256": "ff429c422521aaa1278577a9690c8707a0ac5835c49d4bf95bbd64df76e611cd",
+      "bytes": 6241,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/en/terms/index.html",
+      "sha256": "304b62b58d7d5555554d8312f701397ae46b68a9d2bd434e8e788966817bed05",
+      "bytes": 8487,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/index.html",
+      "sha256": "dd66c9c893a4d4be3d2cd9efd73ed6c87adc6b532d66e0badc615ea40f720911",
+      "bytes": 1316,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/legal-documents.json",
+      "sha256": "ab678c6c211699f0cf9ed8dd8be0885dfbb139537824ef201eb2aac7f32d25d5",
+      "bytes": 65262,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/robots.txt",
+      "sha256": "ed93cc56bd6ff78edccac2cce201ec2d7dcd8f245071c482fb5eeae8567025d5",
+      "bytes": 73,
+      "source": "Generated from reviewed public website source"
+    },
+    {
+      "path": "docs/sitemap.xml",
+      "sha256": "31678afa945652440ed70c03208d5bcf3f16d8bc11c203d581a65db7a982c217",
+      "bytes": 901,
+      "source": "Generated from reviewed public website source"
+    }
+  ]
+}

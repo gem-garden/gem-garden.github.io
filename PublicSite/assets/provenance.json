@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Lightweight website copies; game source assets unchanged",
+  "images": [
+    {
+      "source": "Assets/GemGarden/Resources/Art/Worlds/world_0.png",
+      "output": "garden.webp",
+      "dimensions": [
+        800,
+        1200
+      ],
+      "sha256": "8909e875353207ac9c4b20ea4808bef2ad2120d44effde8bdfa4f086658f6613"
+    },
+    {
+      "source": "Assets/GemGarden/Resources/Art/logo_painted.png",
+      "output": "logo.webp",
+      "dimensions": [
+        640,
+        337
+      ],
+      "sha256": "fe8add8974f7df4b48555f1163e9b1ac7d5f16488080de6465cda828593007b2"
+    },
+    {
+      "source": "Assets/GemGarden/Resources/Art/mascot.png",
+      "output": "mascot.webp",
+      "dimensions": [
+        440,
+        402
+      ],
+      "sha256": "216c8571f2df7015d7b3410d1241266a086b4955dc47c2ea307bef8ccd4cde16"
+    },
+    {
+      "source": "Assets/GemGarden/Resources/Art/gem_0.png",
+      "output": "gem-star.webp",
+      "dimensions": [
+        96,
+        96
+      ],
+      "sha256": "391378041eeb14f6e610d32d5f970421f94aeab002ec368c1eaa214262a53815"
+    },
+    {
+      "source": "Assets/GemGarden/Resources/Art/gem_2.png",
+      "output": "gem-leaf.webp",
+      "dimensions": [
+        96,
+        96
+      ],
+      "sha256": "7235bbc23e25e2210cb9d543a0122c8b75fb8b00c14c038dfd6ba8525f904dd1"
+    },
+    {
+      "source": "Assets/GemGarden/Resources/Art/heart.png",
+      "output": "heart.webp",
+      "dimensions": [
+        96,
+        96
+      ],
+      "sha256": "52a9462fe81d86343c04ba8cc857b6ac406021ec81144a62f00c7fdeb112cad0"
+    }
+  ],
+  "fonts": "Unmodified local TTFs; original OFL notices in licenses/"
+}

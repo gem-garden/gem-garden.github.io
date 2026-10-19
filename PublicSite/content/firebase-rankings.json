@@ -1,0 +1,476 @@
+{
+  "schemaVersion": 1,
+  "releaseProfile": "firebase-rankings",
+  "locales": {
+    "en": {
+      "ui": {},
+      "pages": {
+        "home": {
+          "replaceSections": [
+            {
+              "id": "release-status",
+              "title": "Offline play, optional community records",
+              "paragraphs": [
+                "This version works offline. If you choose Connect in Rankings, Firebase provides an anonymous online profile, community records and friends. Connecting does not upload your full game save or provide cloud-save recovery. The Privacy policy explains the information shared after connection.",
+                "Unity Gaming Services, Game Center, analytics uploads, crash uploads, real advertising and real-money purchases are disabled in this version. The shop uses in-game currency. A clearly labeled three-second reward simulation may appear in development builds; it is not a served advertisement."
+              ],
+              "items": []
+            }
+          ]
+        },
+        "privacy": {
+          "replaceSections": [
+            {
+              "id": "scope",
+              "title": "Who this policy covers",
+              "paragraphs": [
+                "This policy describes Gem Garden {{appVersion}}, published by {{publisherName}}, and these public information pages. Effective date: {{effectiveDate}}.",
+                "This version offers optional Firebase community rankings and friends. The game remains playable offline. Firebase connection starts only when you select Connect; opening an unconnected rankings page does not create an account or contact this backend. Unity Gaming Services, Game Center, analytics uploads, crash uploads, ad networks and in-app purchases are disabled."
+              ],
+              "items": []
+            },
+            {
+              "id": "local-data",
+              "title": "Game data stored on your device",
+              "paragraphs": [
+                "The game saves level unlocks, scores and stars, coins and crystals, lives and refill times, booster counts, achievement and daily-reward history, tutorial state, avatar, language, sound, hints, haptics and motion settings, gameplay counters and timestamps, and your current attempt. A previous save backup helps recover from corruption.",
+                "Your game save stays on the device. After you connect, best level scores can be submitted to the online service separately. Currency, inventory, settings and saved attempts are not uploaded as a cloud save. Online account deletion preserves this offline progress."
+              ],
+              "items": []
+            },
+            {
+              "id": "not-collected",
+              "title": "Permissions and tracking",
+              "paragraphs": [
+                "The game does not request your contacts, precise location, photos, microphone or camera to play or add a friend. It does not use an advertising identifier, personalized advertising or cross-app advertising tracking. Friend codes are entered deliberately; your address book is not uploaded.",
+                "These static pages run no advertising, analytics or cookie-consent service. Selecting a language follows a normal page link without storing a preference cookie."
+              ],
+              "items": []
+            },
+            {
+              "id": "optional-services",
+              "title": "What happens when you connect",
+              "paragraphs": [
+                "Firebase Authentication reuses the existing anonymous identity on this installation or creates one when you explicitly connect. No email, password or chosen public name is requested by the game. Firebase App Check uses Apple App Attest on iOS or Google Play Integrity on Android to check the app and device before the service accepts requests.",
+                "The service stores an account identifier, a generated public name such as Gardener followed by a code, profile status and timestamps; level numbers and best submitted scores; friend codes, requests and accepted relationships; and operational records needed to prevent duplicate requests, limit abuse and process deletion. It also supplies game configuration. There is no chat, public biography or uploaded avatar.",
+                "Your account identifier doubles as your friend code and can appear with your generated name and score in community rankings. Other players can use that code to send a request. Friend requests and accepted relationships are shown to the participating accounts. Share a friend code only if you are comfortable sharing that identifier."
+              ],
+              "items": []
+            },
+            {
+              "id": "sharing",
+              "title": "Providers, purpose and security",
+              "paragraphs": [
+                "The publisher uses Google Firebase Authentication, App Check, Cloud Functions and Firestore to operate these optional features. Authentication, app-integrity and network request information, including IP addresses and app/device information, is processed by the relevant Google and Apple services to authenticate access, protect the service and deliver requests. This is separate from advertising or analytics. {{firebaseRegion}}",
+                "Public names, identifiers and scores are shared through rankings; friend information is shared as described above. We do not sell your game progress or send it to advertising partners. Website hosting and support-mail providers process the requests or messages needed for their services.",
+                "Network requests use HTTPS. The Firebase SDK manages sign-in credentials; game saves, public-score caches and deletion markers do not contain sign-in tokens. Local save checksums detect corruption, not encryption. Protect your device and backups; no system can guarantee absolute security."
+              ],
+              "items": []
+            },
+            {
+              "id": "retention",
+              "title": "How long information is kept",
+              "paragraphs": [
+                "Local progress remains until you remove the app data or the operating system removes it; restoring a device backup may restore earlier data. Online profiles, submitted best scores and friend relationships are retained until account deletion. Loss of anonymous credentials does not automatically delete server data. {{firebaseInactiveAccounts}}",
+                "Ordinary per-profile request receipts have a seven-day expiry, and per-profile abuse-limiting quota records have a two-day expiry. After server deletion completes, a marker remains for 30 days with the hashed account identifier, operation receipt, retry count, any deletion/status quota counters, status and timestamps; the raw account identifier is removed. A pending deletion job is kept while work remains.",
+                "These are expiry settings, not guarantees of erasure at an exact minute. Database expiry cleanup runs asynchronously. Operator-managed platform logs and backups have separate settings: {{firebaseLogs}} {{firebaseBackups}} Google and Apple may retain their own service and security information under their respective policies."
+              ],
+              "items": []
+            },
+            {
+              "id": "rights",
+              "title": "Your choices and privacy requests",
+              "paragraphs": [
+                "You can play and change game preferences without connecting. For online account deletion, open Settings → Privacy & support → Account & data deletion, then choose Delete online account and confirm. This removes the online profile and associated records through the deletion process while preserving local progress; a request marked accepted is not proof that server cleanup has finished.",
+                "Depending on applicable law, you may have rights to access, correct, delete, restrict or object to processing, or complain to a privacy authority. Contact {{supportContact}} with the public account identifier if available. We may require proportionate ownership verification and cannot retrieve device-only data that was never sent to us."
+              ],
+              "items": []
+            },
+            {
+              "id": "audience",
+              "title": "Audience and children",
+              "paragraphs": [
+                "{{audienceStatement}}",
+                "The game does not ask for a date of birth. A parent or guardian can contact the verified support channel about information a child may have submitted or an optional online profile. Anonymous identifiers and public scores are still personal information; they are not treated as exempt simply because no email is requested."
+              ],
+              "items": []
+            },
+            {
+              "id": "changes",
+              "title": "Changes and contact",
+              "paragraphs": [
+                "We will update the effective date and provide any required notice before changing data practices. Enabling another provider, advertising, analytics, purchases or additional collected data requires updated disclosures and review.",
+                "Publisher: {{publisherName}}. Privacy contact: {{supportContact}}."
+              ],
+              "items": []
+            }
+          ],
+          "appendSections": [
+            {
+              "id": "device-cache",
+              "title": "Cached details and anonymous recovery",
+              "paragraphs": [
+                "Ranking, friend and configuration details can be cached on your device across restarts. Their normal freshness window is 600 seconds. This is a refresh interval, not an automatic deletion deadline; older ranking information may remain and be identified as stale. Public names and identifiers in these caches are personal information.",
+                "An anonymous profile is tied to the credentials held by the Firebase SDK on this installation. There is no email/password recovery or account-linking flow in this version. Uninstalling, clearing data, changing devices or losing those credentials can make the account inaccessible without deleting its server data.",
+                "After an accepted online deletion request, the game clears its online detail caches and queued score submissions and signs out, but retains a local deletion-status marker to prevent accidental reconnection or recreation. That marker contains an account/endpoint hash and operation receipt, not a sign-in token or raw account identifier. It can survive app restarts until app data is removed."
+              ],
+              "items": []
+            },
+            {
+              "id": "community-scores",
+              "title": "What community scores mean",
+              "paragraphs": [
+                "Community records are scores reported by players’ devices and are not independently verified competitive results. App-integrity checks do not prove that a score is correct. A ranking gives no entitlement to money, purchases, prizes, currency or paid rewards."
+              ],
+              "items": []
+            }
+          ]
+        },
+        "terms": {
+          "replaceSections": [
+            {
+              "id": "virtual-items",
+              "title": "Progress and virtual items",
+              "paragraphs": [
+                "Coins, crystals, lives, boosters, stars and achievements are game features. They are not money, have no cash redemption value and cannot be traded outside the game.",
+                "The shop spends in-game currency only. Real-money purchases, subscriptions and served advertisements are disabled. Development reward simulations are test features, not paid offers.",
+                "Game progress stays on your device. Optional online scores do not back up your inventory, settings or attempt, and do not provide cloud-save recovery. Removing data, losing a device or restoring a different backup can affect progress."
+              ],
+              "items": []
+            },
+            {
+              "id": "fair-play",
+              "title": "Optional community features and fair play",
+              "paragraphs": [
+                "You choose whether to connect an anonymous profile. Respect other players: do not submit fraudulent scores, impersonate anyone, abuse friend requests or attack the service. A request becomes a friendship only after the receiving player accepts it.",
+                "Community records are unverified scores submitted by devices, not certified competitive results. They do not establish entitlement to prizes, money, purchases, currency or rewards. Connection and rankings may be unavailable when the network, service or app/device integrity checks fail.",
+                "Anonymous credentials may not be recoverable after they are lost. Online account deletion is a separate action from removing local data; accepted deletion requests are processed asynchronously. Read the Data removal and account deletion page before deleting the app or its credentials."
+              ],
+              "items": []
+            }
+          ]
+        },
+        "support": {
+          "replaceSections": [
+            {
+              "id": "online",
+              "title": "Connecting to community rankings",
+              "paragraphs": [
+                "Personal records work offline. Choose Connect on the rankings screen only if you want the optional Firebase community profile. The game uses a generated public name and your account identifier as a friend code. It does not ask for an email or password. Unity Gaming Services and Game Center are disabled in this version.",
+                "An internet connection and supported app/device integrity checks are required. If connection fails, you can continue playing offline. Previously cached records may be shown as stale; the normal detail refresh window is 600 seconds. The game cannot recover an anonymous account if the installation’s credentials are lost.",
+                "Community results are unverified device-reported scores. They are not proof of competitive results or eligibility for prizes. Do not send credentials or payment to anyone claiming they can improve a ranking or restore an unavailable account."
+              ],
+              "items": []
+            },
+            {
+              "id": "data",
+              "title": "Removing data and deleting an online account",
+              "paragraphs": [
+                "For local storage and backups, follow the Data removal page. For the optional online account, open Settings → Privacy & support → Account & data deletion and confirm Delete online account. The game records the request durably before sending it. Accepted means requested, not confirmed complete; a pending request can be retried explicitly with the same account.",
+                "This website does not submit an automatic deletion form. You can request help or account deletion through {{supportContact}} without reinstalling the app. Provide your public friend code if available, never a password or token; support must verify ownership before acting. {{firebaseDeletionResponse}}"
+              ],
+              "items": []
+            }
+          ]
+        },
+        "account-deletion": {
+          "replaceSections": [
+            {
+              "id": "current-release",
+              "title": "Choose what you want to remove",
+              "paragraphs": [
+                "Playing offline does not require an online account. If you selected Connect, this version can create an anonymous Firebase profile with community scores and friends. Online account deletion and local game-data removal are separate actions.",
+                "Deleting the online account preserves your offline levels, currency, inventory, settings and saved attempt. Deleting local app data can lose access to an anonymous account without deleting its server records. If you want both removed, request online deletion before removing the app or its credentials."
+              ],
+              "items": []
+            },
+            {
+              "id": "online-accounts",
+              "title": "Request online account deletion in the game",
+              "paragraphs": [
+                "Open Settings → Privacy & support → Account & data deletion. While connected, choose Delete online account and confirm. A pending request can also be retried explicitly. The game saves deletion intent on the device before sending the request, preventing accidental normal reconnection while it remains pending.",
+                "An accepted message means the server accepted the deletion request; it is not confirmation that cleanup has finished. The game signs out and clears online caches and queued scores after acceptance, retaining only the local deletion-status marker and your normal offline progress. Restarting the app does not automatically retry deletion or reconnect.",
+                "The server removes the profile, submitted scores, friend relationships and reciprocal friend data, per-profile operational receipts and quota records, then the Firebase Authentication identity. A durable job retries incomplete cleanup. The completed job retains a hashed account marker, operation receipt, retry count, any deletion/status quota counters, status and timestamps for 30 days, subject to asynchronous expiry; it no longer contains the raw account identifier. Platform logs and backups follow the separately disclosed settings.",
+                "If the response is lost, keep the app data and retry from the deletion page. The existing anonymous identity must still be available; the retry does not create a new account. If those credentials are lost, contact support. This version does not provide a button to create a replacement profile after deletion, and it cannot delete your underlying Apple or Google account."
+              ],
+              "items": []
+            },
+            {
+              "id": "before-removal",
+              "title": "Before you remove data",
+              "paragraphs": [],
+              "items": [
+                "Request online deletion before removing anonymous credentials if you want server data removed.",
+                "An accepted request is not proof that asynchronous server cleanup has completed.",
+                "Online deletion preserves local gameplay; local removal resets this device’s progress and preferences.",
+                "Backups and platform accounts are separate. Review them with their providers.",
+                "Unity Gaming Services and Game Center are disabled; Firebase deletion does not delete accounts used with other providers."
+              ]
+            }
+          ],
+          "appendSections": [
+            {
+              "id": "external-request",
+              "title": "Request deletion without the app",
+              "paragraphs": [
+                "Email {{supportContact}} with the subject “Gem Garden online account deletion”. Include the public friend code or account identifier if you still have it, and enough information to identify the request. Do not send sign-in tokens, passwords or payment details. This is a support request, not an automatic deletion form.",
+                "The support team must verify ownership proportionately before removing account data. An identifier alone is public and does not prove ownership. Anonymous accounts have no email recovery flow, so losing the original credentials can make verification or recovery impossible; support will explain what can be verified rather than promise recovery. {{firebaseDeletionResponse}}",
+                "{{firebaseInactiveAccounts}}"
+              ],
+              "items": []
+            }
+          ]
+        },
+        "credits": {
+          "replaceSections": [
+            {
+              "id": "platforms",
+              "title": "Platforms and optional services",
+              "paragraphs": [
+                "The optional online profile in this version uses Firebase Authentication, App Check, Cloud Functions and Firestore. iOS app attestation uses Apple App Attest, and Android app attestation uses Google Play Integrity. These references do not imply endorsement by Apple or Google.",
+                "Firebase Analytics, Crashlytics, served advertisements, real-money purchases, Unity Gaming Services and Game Center are disabled in this version. Firebase does not replace or link an account that may have been used with a different provider.",
+                "The backend includes Firebase Admin SDK and Firebase Functions SDK under their applicable Apache-2.0 and MIT licenses, and Express under MIT. The source project retains dependency notices; the separately installed official Firebase Unity and native SDK components remain subject to their distributed notices and terms."
+              ],
+              "items": []
+            }
+          ]
+        }
+      }
+    },
+    "ar": {
+      "ui": {},
+      "pages": {
+        "home": {
+          "replaceSections": [
+            {
+              "id": "release-status",
+              "title": "لعب دون اتصال ونتائج مجتمعية اختيارية",
+              "paragraphs": [
+                "يعمل هذا الإصدار دون اتصال. إذا اخترت «اتصال» في صفحة الترتيب، يوفّر Firebase ملفاً مجهولاً على الإنترنت ونتائج مجتمعية وأصدقاء. الاتصال لا يرفع ملف الحفظ الكامل ولا يوفّر استعادة سحابية للتقدم. توضح سياسة الخصوصية المعلومات التي تتم مشاركتها بعد الاتصال.",
+                "خدمات Unity Gaming Services وGame Center ورفع التحليلات وتقارير الأعطال والإعلانات الفعلية والمشتريات بالمال الحقيقي معطّلة في هذا الإصدار. يستخدم المتجر عملة اللعبة. قد تظهر في نسخ التطوير محاكاة مكافأة لمدة ثلاث ثوانٍ موضّحة بأنها للاختبار؛ وليست إعلاناً من شبكة إعلانية."
+              ],
+              "items": []
+            }
+          ]
+        },
+        "privacy": {
+          "replaceSections": [
+            {
+              "id": "scope",
+              "title": "نطاق هذه السياسة",
+              "paragraphs": [
+                "تصف هذه السياسة لعبة Gem Garden {{appVersion}}، التي ينشرها {{publisherName}}، وصفحات المعلومات هذه. تاريخ السريان: {{effectiveDate}}.",
+                "يوفّر هذا الإصدار ترتيباً مجتمعياً وأصدقاء عبر Firebase بشكل اختياري، مع بقاء اللعبة قابلة للعب دون اتصال. يبدأ اتصال Firebase فقط عند اختيارك «اتصال»؛ وفتح صفحة الترتيب دون اتصال لا ينشئ حساباً ولا يتصل بهذه الخدمة. خدمات Unity Gaming Services وGame Center ورفع التحليلات وتقارير الأعطال وشبكات الإعلانات والمشتريات داخل التطبيق معطّلة."
+              ],
+              "items": []
+            },
+            {
+              "id": "local-data",
+              "title": "بيانات اللعبة المحفوظة على جهازك",
+              "paragraphs": [
+                "تحفظ اللعبة المراحل المفتوحة والنتائج والنجوم والعملات والجواهر والقلوب ومواعيد تجددها وأعداد الأدوات وسجل الإنجازات والمكافآت اليومية وحالة التعليم والصورة الرمزية واللغة والصوت والتلميحات والاهتزاز وتقليل الحركة وعدادات اللعب وأوقاته ومحاولتك الحالية. وتساعد نسخة سابقة من الحفظ على التعافي من تلف الملف.",
+                "يبقى ملف تقدمك على الجهاز. بعد الاتصال، يمكن إرسال أفضل نتائج المراحل إلى الخدمة بصورة منفصلة. لا تُرفع العملات أو الأدوات أو الإعدادات أو المحاولات المحفوظة كحفظ سحابي. حذف الحساب على الإنترنت يحافظ على هذا التقدم المحلي."
+              ],
+              "items": []
+            },
+            {
+              "id": "not-collected",
+              "title": "الأذونات والتتبع",
+              "paragraphs": [
+                "لا تطلب اللعبة جهات اتصالك أو موقعك الدقيق أو صورك أو الميكروفون أو الكاميرا للعب أو إضافة صديق. ولا تستخدم معرّفاً إعلانياً أو إعلانات مخصصة أو تتبعاً إعلانياً بين التطبيقات. تُدخل رموز الأصدقاء باختيارك؛ ولا يُرفع دفتر عناوينك.",
+                "لا تشغّل هذه الصفحات الثابتة خدمة إعلانات أو تحليلات أو موافقة على ملفات تعريف الارتباط. تغيير اللغة يفتح رابط صفحة عادي دون حفظ ملف تفضيل للغة."
+              ],
+              "items": []
+            },
+            {
+              "id": "optional-services",
+              "title": "ما يحدث عند اختيار الاتصال",
+              "paragraphs": [
+                "يعيد Firebase Authentication استخدام الهوية المجهولة الموجودة على هذا التثبيت أو ينشئها عندما تختار الاتصال صراحةً. لا تطلب اللعبة بريداً إلكترونياً أو كلمة مرور أو اسماً عاماً من اختيارك. يستخدم Firebase App Check خدمة App Attest من Apple على iOS أو Play Integrity من Google على Android للتحقق من التطبيق والجهاز قبل قبول طلبات الخدمة.",
+                "تخزّن الخدمة معرّف الحساب واسماً عاماً مولّداً مثل Gardener متبوعاً برمز وحالة الملف وأوقاته؛ وأرقام المراحل وأفضل النتائج المرسلة؛ ورموز الأصدقاء وطلباتهم والعلاقات المقبولة؛ وسجلات تشغيل تمنع تكرار الطلبات وتحد من الإساءة وتعالج الحذف. كما توفّر إعدادات اللعبة. لا توجد دردشة أو نبذة عامة أو صورة رمزية يرفعها المستخدم.",
+                "معرّف حسابك هو أيضاً رمز الصداقة، وقد يظهر مع اسمك المولّد ونتيجتك في الترتيب المجتمعي. يمكن للاعبين الآخرين استخدامه لإرسال طلب صداقة. تظهر الطلبات والعلاقات المقبولة للحسابات المشاركة فيها. لا تشارك رمز الصداقة إلا إذا كنت مرتاحاً لمشاركة هذا المعرّف."
+              ],
+              "items": []
+            },
+            {
+              "id": "sharing",
+              "title": "مقدّمو الخدمة والغرض والأمان",
+              "paragraphs": [
+                "يستخدم الناشر Firebase Authentication وApp Check وCloud Functions وFirestore من Google لتشغيل هذه الميزات الاختيارية. تعالج خدمات Google وApple المعنية معلومات المصادقة وسلامة التطبيق وطلبات الشبكة، بما فيها عناوين IP ومعلومات التطبيق والجهاز، للتحقق من الوصول وحماية الخدمة وتوصيل الطلبات. وهذا منفصل عن الإعلانات أو التحليلات. {{firebaseRegion}}",
+                "تُشارك الأسماء العامة والمعرّفات والنتائج من خلال الترتيب، وتُشارك معلومات الصداقة كما هو موضح أعلاه. لا نبيع تقدمك ولا نرسله إلى شركاء إعلانيين. يعالج مزوّدو استضافة الموقع وبريد الدعم الطلبات أو الرسائل اللازمة لخدماتهم.",
+                "تستخدم طلبات الشبكة HTTPS. تدير حزمة Firebase بيانات تسجيل الدخول؛ ولا تحتوي ملفات حفظ اللعبة أو ذاكرات النتائج العامة أو علامات الحذف على رموز تسجيل الدخول. تكشف بصمات التحقق المحلية تلف الحفظ ولا تعني تشفيره. احمِ جهازك ونسخه الاحتياطية؛ فلا يوجد نظام يضمن الأمان المطلق."
+              ],
+              "items": []
+            },
+            {
+              "id": "retention",
+              "title": "مدة الاحتفاظ بالمعلومات",
+              "paragraphs": [
+                "يبقى التقدم المحلي حتى تحذف بيانات التطبيق أو يزيلها نظام التشغيل؛ وقد تعيد نسخة احتياطية للجهاز بيانات سابقة. تُحفظ الملفات على الإنترنت وأفضل النتائج المرسلة وعلاقات الصداقة حتى حذف الحساب. فقدان بيانات الدخول المجهولة لا يحذف بيانات الخادم تلقائياً. {{firebaseInactiveAccounts}}",
+                "تنتهي صلاحية إيصالات الطلبات العادية الخاصة بالملف بعد سبعة أيام، وسجلات حدود استخدام الملف التي تحد من الإساءة بعد يومين. بعد اكتمال الحذف على الخادم، تبقى علامة لمدة 30 يوماً تتضمن بصمة معرّف الحساب وإيصال العملية وعدد المحاولات وأي عدادات لحدود طلبات الحذف أو حالته والحالة والأوقات؛ ويُزال معرّف الحساب الأصلي. تبقى مهمة الحذف المعلقة ما دام العمل عليها لم ينتهِ.",
+                "هذه مدد انتهاء صلاحية، وليست ضماناً للمحو في دقيقة محددة. يُنفّذ تنظيف البيانات المنتهية بشكل غير متزامن. تخضع سجلات المنصة والنسخ الاحتياطية التي يديرها المشغّل لإعدادات مستقلة: {{firebaseLogs}} {{firebaseBackups}} وقد تحتفظ Google وApple بمعلومات الخدمة والأمان الخاصة بهما وفق سياساتهما."
+              ],
+              "items": []
+            },
+            {
+              "id": "rights",
+              "title": "خياراتك وطلبات الخصوصية",
+              "paragraphs": [
+                "يمكنك اللعب وتغيير التفضيلات دون اتصال بالخدمة. لحذف الحساب على الإنترنت، افتح الإعدادات ← الخصوصية والدعم ← حذف الحساب والبيانات، ثم اختر «حذف الحساب على الإنترنت» وأكّد القرار. يزيل إجراء الحذف الملف وسجلاته المرتبطة مع الحفاظ على تقدمك المحلي؛ وقبول الطلب لا يثبت انتهاء التنظيف على الخادم.",
+                "بحسب القانون المطبق، قد يحق لك الوصول إلى معلوماتك أو تصحيحها أو حذفها أو تقييد معالجتها أو الاعتراض عليها أو تقديم شكوى إلى جهة مختصة بالخصوصية. تواصل عبر {{supportContact}} واذكر معرّف الحساب العام إن توفر. قد نطلب تحققاً متناسباً من الملكية، ولا يمكننا استرجاع بيانات بقيت على جهازك ولم تُرسل إلينا."
+              ],
+              "items": []
+            },
+            {
+              "id": "audience",
+              "title": "الجمهور والأطفال",
+              "paragraphs": [
+                "{{audienceStatement}}",
+                "لا تطلب اللعبة تاريخ الميلاد. يمكن لولي الأمر التواصل مع قناة الدعم المعتمدة بشأن معلومات أرسلها طفل أو ملف اختياري على الإنترنت. تبقى المعرّفات المجهولة والنتائج العامة معلومات شخصية؛ ولا تُستثنى من الحماية لمجرد عدم طلب بريد إلكتروني."
+              ],
+              "items": []
+            },
+            {
+              "id": "changes",
+              "title": "التغييرات والتواصل",
+              "paragraphs": [
+                "سنحدّث تاريخ السريان ونقدّم أي إشعار مطلوب قبل تغيير ممارسات البيانات. يتطلب تفعيل مزوّد آخر أو إعلانات أو تحليلات أو مشتريات أو جمع بيانات إضافية تحديث الإفصاحات ومراجعتها.",
+                "الناشر: {{publisherName}}. للتواصل بشأن الخصوصية: {{supportContact}}."
+              ],
+              "items": []
+            }
+          ],
+          "appendSections": [
+            {
+              "id": "device-cache",
+              "title": "المعلومات المخزّنة مؤقتاً واستعادة الهوية المجهولة",
+              "paragraphs": [
+                "قد تُخزّن تفاصيل الترتيب والأصدقاء والإعدادات مؤقتاً على جهازك وتبقى بعد إعادة التشغيل. مدة صلاحيتها المعتادة قبل التحديث هي 600 ثانية. هذه فترة تحديث وليست موعداً لحذفها تلقائياً؛ فقد تبقى نتائج أقدم وتُعرض بوصفها غير محدثة. الأسماء العامة والمعرّفات في هذه الذاكرات معلومات شخصية.",
+                "يرتبط الملف المجهول ببيانات الدخول التي تحتفظ بها حزمة Firebase على هذا التثبيت. لا يوفّر هذا الإصدار استعادة بالبريد وكلمة المرور أو ربط الحساب. قد يؤدي حذف التطبيق أو مسح بياناته أو تغيير الجهاز أو فقدان بيانات الدخول إلى تعذر الوصول إلى الحساب دون حذف بياناته على الخادم.",
+                "بعد قبول طلب الحذف على الإنترنت، تمسح اللعبة ذاكرات التفاصيل وطلبات إرسال النتائج المنتظرة وتسجّل الخروج، مع الاحتفاظ بعلامة محلية لحالة الحذف تمنع إعادة الاتصال أو إنشاء الحساب دون قصد. تحتوي العلامة على بصمة للحساب والخدمة وإيصال للعملية، وليس رمز دخول أو معرّف الحساب الأصلي. وقد تبقى بعد إعادة تشغيل التطبيق حتى إزالة بياناته."
+              ],
+              "items": []
+            },
+            {
+              "id": "community-scores",
+              "title": "معنى النتائج المجتمعية",
+              "paragraphs": [
+                "النتائج المجتمعية تُبلّغ عنها أجهزة اللاعبين وليست نتائج تنافسية جرى التحقق منها بصورة مستقلة. فحوص سلامة التطبيق لا تثبت صحة النتيجة. ولا يمنح الترتيب حقاً في المال أو المشتريات أو الجوائز أو العملات أو المكافآت المدفوعة."
+              ],
+              "items": []
+            }
+          ]
+        },
+        "terms": {
+          "replaceSections": [
+            {
+              "id": "virtual-items",
+              "title": "التقدم والعناصر الافتراضية",
+              "paragraphs": [
+                "العملات والجواهر والقلوب والأدوات والنجوم والإنجازات عناصر داخل اللعبة. ليست أموالاً، ولا يمكن استبدالها بنقد أو تداولها خارج اللعبة.",
+                "يستخدم المتجر عملة اللعبة فقط. المشتريات بالمال الحقيقي والاشتراكات والإعلانات الفعلية معطّلة. محاكاة المكافآت في نسخ التطوير ميزة اختبار وليست عرضاً مدفوعاً.",
+                "يبقى تقدم اللعبة على جهازك. النتائج الاختيارية على الإنترنت لا تنسخ أدواتك أو إعداداتك أو محاولتك احتياطياً ولا توفّر استعادة سحابية. قد يؤثر حذف البيانات أو فقدان الجهاز أو استعادة نسخة مختلفة على تقدمك."
+              ],
+              "items": []
+            },
+            {
+              "id": "fair-play",
+              "title": "الميزات المجتمعية الاختيارية واللعب النزيه",
+              "paragraphs": [
+                "أنت من يختار الاتصال بملف مجهول. احترم اللاعبين: لا ترسل نتائج مزيفة، ولا تنتحل هوية أحد، ولا تسيء استخدام طلبات الصداقة أو تهاجم الخدمة. لا يتحول الطلب إلى صداقة إلا بعد قبول اللاعب المستلم.",
+                "النتائج المجتمعية نتائج غير موثقة ترسلها الأجهزة وليست نتائج تنافسية معتمدة. ولا تثبت استحقاق جوائز أو أموال أو مشتريات أو عملات أو مكافآت. قد يتعذر الاتصال أو الترتيب عند فشل الشبكة أو الخدمة أو التحقق من سلامة التطبيق والجهاز.",
+                "قد يتعذر استرجاع بيانات الدخول المجهولة بعد فقدانها. حذف الحساب على الإنترنت إجراء منفصل عن إزالة البيانات المحلية، وتُعالج طلبات الحذف المقبولة بشكل غير متزامن. اقرأ صفحة إزالة البيانات وحذف الحساب قبل حذف التطبيق أو بيانات دخوله."
+              ],
+              "items": []
+            }
+          ]
+        },
+        "support": {
+          "replaceSections": [
+            {
+              "id": "online",
+              "title": "الاتصال بالترتيب المجتمعي",
+              "paragraphs": [
+                "تعمل سجلاتك الشخصية دون اتصال. اختر «اتصال» في صفحة الترتيب فقط إذا أردت الملف المجتمعي الاختياري عبر Firebase. تستخدم اللعبة اسماً عاماً مولّداً ومعرّف حسابك كرمز صداقة، ولا تطلب بريداً أو كلمة مرور. خدمات Unity Gaming Services وGame Center معطّلة في هذا الإصدار.",
+                "يلزم اتصال بالإنترنت ونجاح فحوص سلامة التطبيق والجهاز المدعومة. إن تعذر الاتصال، يمكنك متابعة اللعب دون اتصال. قد تظهر النتائج المخزنة سابقاً بوصفها غير محدثة؛ وفترة تحديث التفاصيل المعتادة 600 ثانية. لا تستطيع اللعبة استعادة حساب مجهول عند فقدان بيانات دخوله الخاصة بهذا التثبيت.",
+                "النتائج المجتمعية نتائج غير موثقة يبلّغ عنها الجهاز؛ وليست دليلاً على نتائج تنافسية أو استحقاق جوائز. لا ترسل بيانات دخول أو أموالاً لمن يدّعي قدرته على تحسين ترتيبك أو استرجاع حساب يتعذر الوصول إليه."
+              ],
+              "items": []
+            },
+            {
+              "id": "data",
+              "title": "إزالة البيانات وحذف حساب على الإنترنت",
+              "paragraphs": [
+                "للتخزين المحلي والنسخ الاحتياطية، اتبع صفحة إزالة البيانات. للحساب الاختياري على الإنترنت، افتح الإعدادات ← الخصوصية والدعم ← حذف الحساب والبيانات وأكّد «حذف الحساب على الإنترنت». تسجّل اللعبة الطلب بصورة دائمة قبل إرساله. القبول يعني تقديم الطلب، لا تأكيد اكتمال الحذف؛ ويمكن إعادة طلب معلق باختيارك باستخدام الحساب نفسه.",
+                "لا يرسل هذا الموقع نموذج حذف تلقائياً. يمكنك طلب المساعدة أو حذف الحساب عبر {{supportContact}} دون إعادة تثبيت التطبيق. اذكر رمز الصداقة العام إن توفر، ولا ترسل كلمة مرور أو رمز دخول؛ ويجب التحقق من الملكية قبل التنفيذ. {{firebaseDeletionResponse}}"
+              ],
+              "items": []
+            }
+          ]
+        },
+        "account-deletion": {
+          "replaceSections": [
+            {
+              "id": "current-release",
+              "title": "اختر البيانات التي تريد إزالتها",
+              "paragraphs": [
+                "لا يتطلب اللعب دون اتصال حساباً على الإنترنت. إذا اخترت «اتصال»، فقد ينشئ هذا الإصدار ملف Firebase مجهولاً بنتائج مجتمعية وأصدقاء. حذف الحساب على الإنترنت وإزالة بيانات اللعبة المحلية إجراءان منفصلان.",
+                "يحافظ حذف الحساب على الإنترنت على مراحلك وعملاتك وأدواتك وإعداداتك ومحاولتك المحلية. وقد يؤدي مسح بيانات التطبيق إلى فقدان الوصول إلى الحساب المجهول دون حذف سجلاته على الخادم. إذا أردت إزالة الاثنين، فاطلب الحذف على الإنترنت قبل حذف التطبيق أو بيانات دخوله."
+              ],
+              "items": []
+            },
+            {
+              "id": "online-accounts",
+              "title": "طلب حذف الحساب على الإنترنت من اللعبة",
+              "paragraphs": [
+                "افتح الإعدادات ← الخصوصية والدعم ← حذف الحساب والبيانات. أثناء الاتصال، اختر «حذف الحساب على الإنترنت» وأكّد القرار. يمكن أيضاً إعادة طلب معلق باختيارك. تحفظ اللعبة نية الحذف على الجهاز قبل إرسال الطلب، لمنع إعادة الاتصال العادية دون قصد أثناء بقائه معلقاً.",
+                "رسالة القبول تعني أن الخادم قبل الطلب، وليست تأكيداً لانتهاء التنظيف. بعد القبول تسجّل اللعبة الخروج وتمسح ذاكرات الإنترنت والنتائج المنتظرة، وتحتفظ فقط بعلامة حالة الحذف المحلية وتقدمك العادي دون اتصال. إعادة تشغيل التطبيق لا تعيد طلب الحذف أو الاتصال تلقائياً.",
+                "يحذف الخادم الملف والنتائج المرسلة وعلاقات الصداقة وبياناتها المقابلة وإيصالات التشغيل وسجلات الحدود الخاصة بالملف، ثم هوية Firebase Authentication. تعيد مهمة دائمة محاولة التنظيف غير المكتمل. وتحتفظ المهمة المكتملة ببصمة معرّف الحساب وإيصال العملية وعدد المحاولات وأي عدادات لحدود طلبات الحذف أو حالته والحالة والأوقات لمدة 30 يوماً، مع انتهاء صلاحية غير متزامن؛ ولا يبقى معرّف الحساب الأصلي فيها. تتبع سجلات المنصة والنسخ الاحتياطية الإعدادات المفصح عنها بصورة منفصلة.",
+                "إذا فُقد الرد، احتفظ ببيانات التطبيق وأعد المحاولة من صفحة الحذف. يجب أن تبقى الهوية المجهولة السابقة متاحة؛ ولا تنشئ إعادة المحاولة حساباً جديداً. إذا فُقدت بيانات الدخول، فتواصل مع الدعم. لا يوفّر هذا الإصدار زر إنشاء ملف بديل بعد الحذف، ولا يمكنه حذف حساب Apple أو Google الأساسي الخاص بك."
+              ],
+              "items": []
+            },
+            {
+              "id": "before-removal",
+              "title": "قبل إزالة البيانات",
+              "paragraphs": [],
+              "items": [
+                "اطلب الحذف على الإنترنت قبل إزالة بيانات الدخول المجهولة إذا أردت حذف بيانات الخادم.",
+                "قبول الطلب لا يثبت انتهاء التنظيف غير المتزامن على الخادم.",
+                "حذف الحساب على الإنترنت يحافظ على اللعب المحلي؛ أما الإزالة المحلية فتعيد ضبط تقدم هذا الجهاز وتفضيلاته.",
+                "النسخ الاحتياطية وحسابات المنصات منفصلة؛ راجعها مع مزوّديها.",
+                "خدمات Unity Gaming Services وGame Center معطّلة؛ وحذف Firebase لا يحذف حسابات لدى مزوّدين آخرين."
+              ]
+            }
+          ],
+          "appendSections": [
+            {
+              "id": "external-request",
+              "title": "طلب الحذف دون التطبيق",
+              "paragraphs": [
+                "أرسل بريداً إلى {{supportContact}} بعنوان «حذف حساب Gem Garden على الإنترنت». اذكر رمز الصداقة العام أو معرّف الحساب إن كان متاحاً، ومعلومات كافية لتحديد الطلب. لا ترسل رموز دخول أو كلمات مرور أو بيانات دفع. هذه رسالة دعم وليست نموذج حذف تلقائياً.",
+                "يجب على فريق الدعم التحقق من الملكية بصورة متناسبة قبل حذف بيانات الحساب. المعرّف وحده عام ولا يثبت الملكية. لا توجد استعادة بالبريد للحسابات المجهولة، ولذلك قد يجعل فقدان بيانات الدخول الأصلية التحقق أو الاستعادة متعذرين؛ وسيوضح الدعم ما يمكن التحقق منه دون وعد بالاستعادة. {{firebaseDeletionResponse}}",
+                "{{firebaseInactiveAccounts}}"
+              ],
+              "items": []
+            }
+          ]
+        },
+        "credits": {
+          "replaceSections": [
+            {
+              "id": "platforms",
+              "title": "المنصات والخدمات الاختيارية",
+              "paragraphs": [
+                "يستخدم الملف الاختياري على الإنترنت في هذا الإصدار Firebase Authentication وApp Check وCloud Functions وFirestore. يستخدم التحقق على iOS خدمة App Attest من Apple، وعلى Android خدمة Play Integrity من Google. لا تعني هذه الإشارات اعتماد اللعبة من Apple أو Google.",
+                "خدمات Firebase Analytics وCrashlytics والإعلانات الفعلية والمشتريات بالمال الحقيقي وUnity Gaming Services وGame Center معطّلة في هذا الإصدار. ولا يستبدل Firebase حساباً استُخدم مع مزوّد آخر ولا يربطه.",
+                "تتضمن الخدمة حزم Firebase Admin SDK وFirebase Functions SDK وفق تراخيص Apache-2.0 وMIT المنطبقة، وExpress وفق MIT. يحتفظ المشروع بإشعارات التبعيات؛ وتخضع مكوّنات Firebase Unity وحزم المنصات الرسمية المثبتة بصورة منفصلة لإشعاراتها وشروطها المرفقة."
+              ],
+              "items": []
+            }
+          ]
+        }
+      }
+    }
+  }
+}

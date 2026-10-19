@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+PublicSite/dist/
+PublicSite/generated/firebase-preview/

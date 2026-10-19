@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "mode": "release",
+  "isDraft": false,
+  "releaseBlockers": [],
+  "offlineDocuments": 12,
+  "audit": {
+    "htmlPages": 14,
+    "checkedReferences": 396,
+    "errors": []
+  },
+  "deployed": false
+}

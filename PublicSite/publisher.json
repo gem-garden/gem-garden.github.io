@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appVersion": "1.8.0",
+  "releaseProfile": "offline-default",
+  "publisherName": "GemGarden",
+  "supportEmail": "gemgarden60@gmail.com",
+  "baseUrl": "https://gem-garden.github.io",
+  "jurisdiction": "",
+  "effectiveDate": "2026-10-19",
+  "minimumAge": 0,
+  "childrenAudience": true,
+  "audienceStatementEn": "Gem Garden is intended for a broad audience of all ages, including children and families. Younger children may need help from a parent or guardian with reading and puzzle planning. Store age ratings have not yet been assigned; the rating displayed by each store will reflect its content review and regional rules.",
+  "audienceStatementAr": "تستهدف Gem Garden جمهوراً واسعاً من جميع الأعمار، بما في ذلك الأطفال والعائلات. قد يحتاج الأطفال الأصغر سناً إلى مساعدة ولي الأمر في القراءة والتخطيط لحل الألغاز. لم تُمنح اللعبة تصنيفات عمرية من المتاجر بعد؛ وسيعكس التصنيف المعروض في كل متجر مراجعة المحتوى والقواعد الإقليمية.",
+  "supportRetentionDays": null,
+  "hostingProvider": "GitHub Pages",
+  "hostingRegion": "",
+  "hostingLogRetentionDays": null,
+  "hostingDescriptionEn": "GitHub logs visitors’ IP addresses for security, including visits without a GitHub sign-in. GitHub controls the hosting infrastructure, processing locations and retention under its General Privacy Statement. Its public Pages documentation does not state a fixed log-retention period, and GemGarden does not set that period. No GitHub account is needed to read these pages.",
+  "hostingDescriptionAr": "تسجّل GitHub عناوين IP للزوار لأغراض الأمان، بما في ذلك الزيارات دون تسجيل الدخول إلى GitHub. تتحكم GitHub في بنية الاستضافة ومواقع المعالجة والاحتفاظ وفق بيان الخصوصية العام لديها. لا تحدد وثائق Pages العامة مدة ثابتة للاحتفاظ بالسجلات، ولا تضبط GemGarden هذه المدة. لا يلزم حساب GitHub لقراءة هذه الصفحات.",
+  "reviewed": true,
+  "verified": {
+    "publisherIdentity": true,
+    "supportChannel": true,
+    "domainOwnership": true,
+    "jurisdiction": false,
+    "audience": true,
+    "childrenSafeguards": true,
+    "privacyTerms": true,
+    "hosting": true
+  },
+  "services": {
+    "unityGamingServices": false,
+    "gameCenter": false,
+    "firebase": false,
+    "analytics": false,
+    "crashUploads": false,
+    "rewardedAds": false,
+    "inAppPurchases": false
+  },
+  "storeLinks": {
+    "appStore": "",
+    "googlePlay": ""
+  },
+  "supportRetentionMode": "purpose-limited",
+  "supportRetentionStatementEn": "Support messages are kept only while needed to answer the request, investigate the reported issue, protect the service or meet an applicable legal obligation. The period depends on the issue and those obligations; messages are deleted or anonymized when no longer needed. You may ask for removal through the support address",
+  "supportRetentionStatementAr": "تُحتفظ رسائل الدعم فقط ما دامت لازمة للرد على الطلب أو التحقيق في المشكلة المبلّغ عنها أو حماية الخدمة أو الوفاء بالتزام قانوني منطبق. تعتمد المدة على المشكلة وتلك الالتزامات؛ وتُحذف الرسائل أو تُزال هويتها عند انتهاء الحاجة إليها. يمكنك طلب إزالتها عبر عنوان الدعم",
+  "hostingRetentionMode": "provider-managed",
+  "hostingPolicyUrl": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
+  "jurisdictionMode": "applicable-law"
+}

@@ -1,0 +1,868 @@
+{
+  "schemaVersion": 1,
+  "releaseProfile": "offline-default",
+  "isDraft": false,
+  "publisherName": "GemGarden",
+  "supportEmail": "gemgarden60@gmail.com",
+  "baseUrl": "https://gem-garden.github.io",
+  "documents": [
+    {
+      "id": "home",
+      "language": "en",
+      "title": "Welcome to the garden",
+      "summary": "Match sparkling gems, follow a winding path and discover a new corner of a colorful fantasy world.",
+      "sections": [
+        {
+          "id": "game",
+          "title": "An adventure, one match at a time",
+          "paragraphs": [
+            "Find clever swaps, set off cascading matches and meet the friendly guardians of 20 distinct worlds. Gem Garden brings 200 levels, daily rewards and long-term achievements to a portrait puzzle game you can play at your own pace."
+          ],
+          "items": []
+        },
+        {
+          "id": "your-garden",
+          "title": "A garden that feels like yours",
+          "paragraphs": [],
+          "items": [
+            "Play offline with progress saved on your device.",
+            "Choose English or Arabic, or follow your device language.",
+            "Adjust music, sound, hints and motion in Settings.",
+            "Replay a level to improve your personal best and stars."
+          ]
+        },
+        {
+          "id": "release-status",
+          "title": "About this release",
+          "paragraphs": [
+            "The release described here does not require an online account. Online rankings, friends, Game Center and the optional Firebase backend are disabled. Real advertising and real-money purchases are also disabled; the shop uses in-game currency.",
+            "A development build may show a clearly labeled three-second reward simulation for testing. It is not an advertisement served by an ad network."
+          ],
+          "items": []
+        },
+        {
+          "id": "player-information",
+          "title": "Everything you need to know",
+          "paragraphs": [
+            "Read how local progress is stored, find help, or learn how to remove your data. The same policy text is available inside the game without internet access. In the game, open Settings → Privacy & support."
+          ],
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "language": "en",
+      "title": "Privacy policy",
+      "summary": "A clear account of what this release stores, what stays on your device and how you can stay in control.",
+      "sections": [
+        {
+          "id": "scope",
+          "title": "Who this policy covers",
+          "paragraphs": [
+            "This policy describes Gem Garden 1.8.0, published by GemGarden, and these public information pages. Effective date: 2026-10-19.",
+            "This policy covers the offline version. It does not require registration and does not activate Unity Gaming Services, Game Center, Firebase, analytics uploads, crash uploads, real ad networks or in-app purchases."
+          ],
+          "items": []
+        },
+        {
+          "id": "local-data",
+          "title": "Game data stored on your device",
+          "paragraphs": [
+            "The game saves progress in its app storage so you can resume playing. This includes level unlocks, scores and stars, coins and crystals, lives and refill times, booster counts, achievement and daily-reward history, tutorial state, your selected avatar, language, sound, hints, haptics and motion settings, and the current attempt.",
+            "It also stores gameplay counters and timestamps used for rewards and recovery, and a previous save backup. These records are used to operate the game. The current release does not send this save to the publisher or an online ranking service."
+          ],
+          "items": []
+        },
+        {
+          "id": "not-collected",
+          "title": "Permissions and tracking",
+          "paragraphs": [
+            "The game does not request your contacts, precise location, photos, microphone or camera to play. The offline release does not read an advertising identifier or track activity across other companies' apps or websites.",
+            "GemGarden adds no advertising, analytics, cookies or tracking scripts to these static pages. Selecting a language follows a normal page link; it does not create a preference cookie. The hosting provider still processes ordinary connection information as explained below."
+          ],
+          "items": []
+        },
+        {
+          "id": "support-data",
+          "title": "If you contact us",
+          "paragraphs": [
+            "You choose what to include in a support message. A message may contain your email address, name, device and app version, a description of the issue and any attachment you send. We use it to respond, investigate the problem and protect the service from abuse. Do not send passwords, payment details or unrelated sensitive information.",
+            "Support contact: gemgarden60@gmail.com. Support-message retention: Support messages are kept only while needed to answer the request, investigate the reported issue, protect the service or meet an applicable legal obligation. The period depends on the issue and those obligations; messages are deleted or anonymized when no longer needed. You may ask for removal through the support address."
+          ],
+          "items": []
+        },
+        {
+          "id": "website-hosting",
+          "title": "Website and platform services",
+          "paragraphs": [
+            "Your browser must send ordinary request information, such as an IP address and browser information, to the host to load a website. This website is hosted by GitHub Pages. GitHub logs visitors’ IP addresses for security, including visits without a GitHub sign-in. GitHub controls the hosting infrastructure, processing locations and retention under its General Privacy Statement. Its public Pages documentation does not state a fixed log-retention period, and GemGarden does not set that period. No GitHub account is needed to read these pages.",
+            "Apple, Google, your email provider and your device's backup provider handle their own services under their own policies. Your operating system may include app data in device backups according to your settings. These are separate from a Gem Garden account or publisher-operated cloud save."
+          ],
+          "items": []
+        },
+        {
+          "id": "optional-services",
+          "title": "Optional services are not active",
+          "paragraphs": [
+            "Online features are not available in the release described here. Your personal progress and records work on the device without connecting to these services.",
+            "If a future release enables accounts, server profiles, remote configuration, rankings or friends, we will first update this policy and the in-app disclosures to identify the data, providers, purpose, retention and deletion process. Firebase, Unity Gaming Services and Game Center must not be treated as live features of this release."
+          ],
+          "items": []
+        },
+        {
+          "id": "sharing",
+          "title": "Sharing and security",
+          "paragraphs": [
+            "The offline game does not sell your local progress or send it to advertising partners. A configured website host and support-mail provider process requests or messages needed to deliver those services.",
+            "Local app storage and device security protect access on your device. Save checksums detect corruption; they are not encryption. Protect your device and backups. No system can guarantee absolute security."
+          ],
+          "items": []
+        },
+        {
+          "id": "retention",
+          "title": "Retention and removal",
+          "paragraphs": [
+            "Local progress remains until you remove the app's stored data or the operating system removes it. A backup restored later may restore earlier progress. We cannot remotely read or erase a save that exists only on your device.",
+            "The Data removal page explains device-specific steps. Removing local data does not delete a separate platform account or any online account that may have been used in a different release."
+          ],
+          "items": []
+        },
+        {
+          "id": "rights",
+          "title": "Your choices and privacy requests",
+          "paragraphs": [
+            "You can change game preferences without creating an account. Depending on the law that applies to you, you may have rights to access, correct, delete, restrict or object to processing of personal information, or complain to your local privacy authority.",
+            "For information you have sent us, contact gemgarden60@gmail.com. We may need proportionate information to verify a request. We cannot retrieve device-only data that has not been provided to us."
+          ],
+          "items": []
+        },
+        {
+          "id": "audience",
+          "title": "Audience and children",
+          "paragraphs": [
+            "Gem Garden is intended for a broad audience of all ages, including children and families. Younger children may need help from a parent or guardian with reading and puzzle planning. Store age ratings have not yet been assigned; the rating displayed by each store will reflect its content review and regional rules.",
+            "The offline game does not ask for a date of birth, registration, contact details or permission to access a child’s contacts, camera, microphone or location. It has no live advertising, purchases, chat or public player profiles. A parent or guardian should handle support messages and external websites for younger children. Please do not send a child’s full name, school, photograph or other unnecessary personal details; contact us if a child has sent information you want removed."
+          ],
+          "items": []
+        },
+        {
+          "id": "changes",
+          "title": "Changes and contact",
+          "paragraphs": [
+            "We will update the effective date when this policy changes and provide any notice required before changing data practices. Enabling an optional online service requires a new review of the policy and store disclosures.",
+            "Publisher: GemGarden. Privacy contact: gemgarden60@gmail.com."
+          ],
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "terms",
+      "language": "en",
+      "title": "Terms of use",
+      "summary": "The terms for enjoying Gem Garden and using its player information pages.",
+      "sections": [
+        {
+          "id": "agreement",
+          "title": "About these terms",
+          "paragraphs": [
+            "These terms apply to Gem Garden 1.8.0 and its information pages, provided by GemGarden. Effective date: 2026-10-19. Read the Privacy policy for data handling.",
+            "Use the game in accordance with applicable law and the terms of the store through which you obtained it. If you cannot agree to these terms, do not use the game. Nothing here removes rights that the law does not allow us to exclude."
+          ],
+          "items": []
+        },
+        {
+          "id": "permission",
+          "title": "Permission to play",
+          "paragraphs": [
+            "You receive a personal, limited permission to install and play an authorized copy of the game. Ownership of the game, artwork, audio and software is not transferred. Open-source components remain subject to their own licenses.",
+            "Do not distribute unauthorized copies, impersonate the publisher, attack services or bypass technical safeguards. Activities expressly permitted by applicable law or an open-source license remain permitted.",
+            "For an App Store copy, Apple's standard app license applies unless an approved custom license is provided through the store. These terms supplement the applicable store terms; they do not replace them or reduce mandatory consumer rights."
+          ],
+          "items": []
+        },
+        {
+          "id": "audience",
+          "title": "Who may play",
+          "paragraphs": [
+            "Gem Garden is intended for a broad audience of all ages, including children and families. Younger children may need help from a parent or guardian with reading and puzzle planning. Store age ratings have not yet been assigned; the rating displayed by each store will reflect its content review and regional rules.",
+            "If you cannot legally agree to these terms yourself, a parent or legal guardian must review and approve your use where required by law."
+          ],
+          "items": []
+        },
+        {
+          "id": "virtual-items",
+          "title": "Progress and virtual items",
+          "paragraphs": [
+            "Coins, crystals, lives, boosters, stars and achievements are game features. They are not money, have no cash redemption value and cannot be traded outside the game.",
+            "The current shop spends in-game currency only. Real-money purchases, subscriptions and served advertisements are disabled. Development reward simulations are test features, not paid offers.",
+            "Progress is stored locally in this release. Removing app data, losing a device or restoring a different backup can affect progress; there is no publisher cloud recovery service in the offline release."
+          ],
+          "items": []
+        },
+        {
+          "id": "fair-play",
+          "title": "Fair play and future online features",
+          "paragraphs": [
+            "Play fairly and respect other players if online features become available in a later release. Do not submit fraudulent scores, misuse another person's identity or use a service to harass others.",
+            "Online accounts, rankings and friends are currently disabled. Additional terms and clear notices will be provided before a future release activates a service that needs them."
+          ],
+          "items": []
+        },
+        {
+          "id": "updates",
+          "title": "Updates and availability",
+          "paragraphs": [
+            "We may provide updates to improve or repair the game. Features and balancing may change, subject to applicable consumer rights. We do not promise that every device or operating-system version will remain supported indefinitely.",
+            "Third-party platforms, stores and device backups are outside our control. These information pages describe the features available in the release they cover."
+          ],
+          "items": []
+        },
+        {
+          "id": "responsibility",
+          "title": "Responsibility and consumer rights",
+          "paragraphs": [
+            "Use the game and website responsibly. To the extent permitted by applicable law, they are provided as available without a promise of uninterrupted or error-free operation.",
+            "These terms do not exclude liability or consumer remedies that cannot lawfully be excluded, including applicable mandatory rights relating to defective digital content."
+          ],
+          "items": []
+        },
+        {
+          "id": "law",
+          "title": "Applicable law",
+          "paragraphs": [
+            "These terms are subject to applicable law, including mandatory consumer and privacy protections in your place of residence. They do not select a particular country's law or an exclusive court, and do not limit rights that cannot lawfully be excluded.",
+            "Contact gemgarden60@gmail.com about these terms or a problem with the game."
+          ],
+          "items": []
+        },
+        {
+          "id": "changes",
+          "title": "Changes to these terms",
+          "paragraphs": [
+            "Material changes will be reflected in the effective date and communicated as required by law. Review the terms that apply to the version you use."
+          ],
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "language": "en",
+      "title": "Support",
+      "summary": "Find quick answers and the right information to include when you need help.",
+      "sections": [
+        {
+          "id": "contact",
+          "title": "Contact Gem Garden support",
+          "paragraphs": [
+            "Support contact: gemgarden60@gmail.com.",
+            "Include the app version, iPhone or Android model, operating-system version and a short description of what happened. If helpful, include a screenshot after removing personal information. A parent or guardian should contact support for a young child. Never send a password, payment card, authentication token or unnecessary information about a child."
+          ],
+          "items": []
+        },
+        {
+          "id": "progress",
+          "title": "Progress and saved games",
+          "paragraphs": [
+            "Progress is saved on the device. Return to Home or pause before closing an active attempt so the game can checkpoint normally. Keep your device's backup settings in mind before deleting the app or clearing storage.",
+            "This release has no publisher cloud-save recovery service. We cannot promise to recover a save that has been deleted from the device and its backups."
+          ],
+          "items": []
+        },
+        {
+          "id": "sound",
+          "title": "Sound, hints and motion",
+          "paragraphs": [
+            "Open Settings to adjust music and sound volume separately, toggle haptics, change the hint delay or turn hints off, and reduce motion. The default music and sound volumes are 30%.",
+            "On iPhone, game audio can play while the hardware Silent mode is enabled. Your device's volume, connected audio device and system audio controls still affect what you hear."
+          ],
+          "items": []
+        },
+        {
+          "id": "lives",
+          "title": "Lives, rewards and tools",
+          "paragraphs": [
+            "Lives regenerate over time up to the maximum of five. A full-heart indicator means another refill is not needed. The shop uses in-game currency in this release.",
+            "Tap a selected booster again to deselect it. When a rewarded provider is unavailable, no served advertisement is shown. Development builds can use a labeled three-second simulation for testing."
+          ],
+          "items": []
+        },
+        {
+          "id": "language",
+          "title": "Language and accessibility",
+          "paragraphs": [
+            "The default language follows a supported device language; other device languages use English. You can choose English or Arabic in Settings.",
+            "The interface supports portrait safe areas and reduced motion. Tell us your device model and language if text or controls do not fit correctly."
+          ],
+          "items": []
+        },
+        {
+          "id": "online",
+          "title": "Online rankings and accounts",
+          "paragraphs": [
+            "Personal records work offline. Unity Gaming Services, Game Center and the optional Firebase backend are disabled in this release, so online friend and global records are unavailable.",
+            "A future service release will include its own connection and deletion instructions. Do not send credentials or payment to anyone claiming they can activate an unavailable service."
+          ],
+          "items": []
+        },
+        {
+          "id": "data",
+          "title": "Removing data",
+          "paragraphs": [
+            "Use the Data removal page for local storage and backup guidance. Clearing local data is permanent unless a separate backup restores it. The website does not currently submit an online deletion request or create a support ticket automatically."
+          ],
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "account-deletion",
+      "language": "en",
+      "title": "Data removal and account deletion",
+      "summary": "Understand the difference between removing this device's progress and deleting an online account.",
+      "sections": [
+        {
+          "id": "current-release",
+          "title": "This release uses local progress",
+          "paragraphs": [
+            "Gem Garden's offline version does not create a publisher-operated online account. Unity Gaming Services, Game Center and the optional Firebase backend are disabled. There is no active cloud account created by this release for this page to delete.",
+            "This page provides removal instructions; it is not a form that submits a deletion request. For information you have sent through support, use the verified contact shown below."
+          ],
+          "items": []
+        },
+        {
+          "id": "iphone",
+          "title": "Remove local data on iPhone",
+          "paragraphs": [
+            "In iPhone Settings, open General, then iPhone Storage, then Gem Garden, and choose Delete App. Confirm the deletion. Offload App retains documents and data and is not the same as deleting them.",
+            "Removing app data removes this device's progress, scores, stars, currency, boosters, achievements, settings and saved attempt. Check your backup settings separately; restoring a device backup may restore earlier data."
+          ],
+          "items": []
+        },
+        {
+          "id": "android",
+          "title": "Remove local data on Android",
+          "paragraphs": [
+            "In Android Settings, open Apps, then Gem Garden, then Storage or Storage & cache, and choose Clear storage or Clear data. Menu names vary by device. You can also uninstall the app and review Android's backup settings.",
+            "Removing local data resets progress and preferences on that device. A system backup or transfer may retain or restore data separately."
+          ],
+          "items": []
+        },
+        {
+          "id": "online-accounts",
+          "title": "Local removal is not cloud deletion",
+          "paragraphs": [
+            "Signing out, uninstalling, clearing a local save or changing a player name does not by itself delete a remote account, public score or friend relationship.",
+            "If you used an online-enabled build, contact gemgarden60@gmail.com and identify the provider and player ID if available. Do not send passwords or sign-in tokens. The shipped UGS adapter does not yet provide a complete deletion workflow across Authentication, Leaderboards and Friends; that integration must remain disabled until its deletion process is implemented and disclosed.",
+            "A future Firebase deletion flow must remove the authenticated player's associated server data as well as the identity. It is not active in this release. An app cannot delete your underlying Apple or Google account."
+          ],
+          "items": []
+        },
+        {
+          "id": "support-information",
+          "title": "Remove information sent to support",
+          "paragraphs": [
+            "Contact gemgarden60@gmail.com with a request to remove information you previously sent. Include only what is needed to locate the conversation. We may ask for proportionate verification before acting.",
+            "Support messages are kept only while needed to answer the request, investigate the reported issue, protect the service or meet an applicable legal obligation. The period depends on the issue and those obligations; messages are deleted or anonymized when no longer needed. You may ask for removal through the support address. Any information that must be retained for a legal obligation or a specific security reason will be explained in the response, subject to applicable law. No blanket retention exception is promised."
+          ],
+          "items": []
+        },
+        {
+          "id": "before-removal",
+          "title": "Before you remove data",
+          "paragraphs": [],
+          "items": [
+            "Local removal affects progress and saved attempts, not just display preferences.",
+            "A backup may contain an earlier copy; review it separately with your platform provider.",
+            "There are no active real-money purchases or subscriptions in this release.",
+            "Do not assume that uninstalling deletes an account used in a different, online-enabled build."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "credits",
+      "language": "en",
+      "title": "Credits and third-party notices",
+      "summary": "The artwork, tools and libraries behind Gem Garden.",
+      "sections": [
+        {
+          "id": "original-work",
+          "title": "Original game and artwork",
+          "paragraphs": [
+            "Gem Garden's gameplay, interfaces, reusable vector icons and audio were created for this project. The environment paintings, mascot and painted title were generated for the project with image-generation tools; generation prompts and asset provenance are retained in the source project.",
+            "The reference design image is not used as a screenshot background or hidden interface layer. The 20 world paintings and guardian portraits are separate reusable assets."
+          ],
+          "items": []
+        },
+        {
+          "id": "unity",
+          "title": "Unity runtime and packages",
+          "paragraphs": [
+            "The game uses the Unity engine, uGUI and 2D Sprite packages under their applicable Unity terms. NUnit and the Unity Test Framework are development/test dependencies rather than game features.",
+            "Optional Unity Authentication, Leaderboards, Friends, Services Core and Wire packages are included for future configured online features. They remain disabled in the current release. Relevant Unity package notices are preserved with the project."
+          ],
+          "items": []
+        },
+        {
+          "id": "open-source",
+          "title": "Open-source components",
+          "paragraphs": [
+            "Newtonsoft.Json and related components include MIT-licensed software. Unity service packages include additional third-party notices, including MiniJson, websocket-sharp and unity-websocket-webgl where distributed. The source project retains the installed package notices.",
+            "The game fonts are Lilita One Regular and Noto Sans Arabic Bold, distributed under the SIL Open Font License 1.1. Their original copyright and license notices are provided with the game and this website."
+          ],
+          "items": []
+        },
+        {
+          "id": "website",
+          "title": "This website",
+          "paragraphs": [
+            "These pages use local copies of original Gem Garden artwork and fonts. No remote font provider, advertising script, analytics library or social-media embed is required to view them.",
+            "Website image copies are resized or compressed for delivery. The game source assets and their editable originals remain separate."
+          ],
+          "items": []
+        },
+        {
+          "id": "platforms",
+          "title": "Platforms and optional services",
+          "paragraphs": [
+            "Apple Game Center uses Apple's system framework; the Android and iOS builds use their platform APIs. These references do not imply endorsement by Apple, Google or Unity.",
+            "Firebase backend work is optional and disabled. The current game does not enable Firebase Analytics, Crashlytics, served ads or real-money purchases. Third-party services have their own terms when activated in a separately reviewed release."
+          ],
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "language": "ar",
+      "title": "أهلاً بك في الحديقة",
+      "summary": "طابق الجواهر المتلألئة، واتبع الطريق المتعرّج، واكتشف عوالم خيالية مليئة بالألوان.",
+      "sections": [
+        {
+          "id": "game",
+          "title": "مغامرة تبدأ بمطابقة",
+          "paragraphs": [
+            "اختر تبديلات ذكية، وأطلق سلاسل المطابقات، وتعرّف على حرّاس ٢٠ عالماً مختلفاً. تضم حديقة الجواهر ٢٠٠ مرحلة ومكافآت يومية وإنجازات طويلة المدى، في لعبة ألغاز عمودية تلعبها بالوتيرة التي تناسبك."
+          ],
+          "items": []
+        },
+        {
+          "id": "your-garden",
+          "title": "حديقة تناسبك",
+          "paragraphs": [],
+          "items": [
+            "العب دون اتصال مع حفظ تقدمك على جهازك.",
+            "اختر العربية أو الإنجليزية، أو اتبع لغة الجهاز.",
+            "اضبط الموسيقى والأصوات والتلميحات والحركة من الإعدادات.",
+            "أعد المرحلة لتحسين أفضل نتيجة ونجومك."
+          ]
+        },
+        {
+          "id": "release-status",
+          "title": "عن هذا الإصدار",
+          "paragraphs": [
+            "لا يتطلب الإصدار الموضّح هنا حساباً عبر الإنترنت. الترتيب والأصدقاء وGame Center والخادم الاختياري المبني على Firebase معطّلة. كما أن الإعلانات الفعلية والمشتريات بالأموال الحقيقية معطّلة؛ ويستخدم المتجر عملة داخل اللعبة.",
+            "قد يعرض إصدار التطوير محاكاة مكافأة واضحة مدتها ثلاث ثوانٍ لأغراض الاختبار. وهي ليست إعلاناً مقدّماً من شبكة إعلانات."
+          ],
+          "items": []
+        },
+        {
+          "id": "player-information",
+          "title": "كل ما تحتاج إلى معرفته",
+          "paragraphs": [
+            "تعرّف على طريقة حفظ التقدم محلياً، وابحث عن المساعدة، أو اقرأ كيفية إزالة بياناتك. يتوفر النص نفسه داخل اللعبة دون الحاجة إلى الإنترنت. من داخل اللعبة، افتح الإعدادات ← الخصوصية والدعم."
+          ],
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "language": "ar",
+      "title": "سياسة الخصوصية",
+      "summary": "توضيح لما يحفظه هذا الإصدار، وما يبقى على جهازك، والخيارات المتاحة لك.",
+      "sections": [
+        {
+          "id": "scope",
+          "title": "نطاق هذه السياسة",
+          "paragraphs": [
+            "تصف هذه السياسة لعبة حديقة الجواهر بالإصدار 1.8.0، التي ينشرها GemGarden، وصفحات المعلومات هذه. تاريخ السريان: 2026-10-19.",
+            "تغطي هذه السياسة الإصدار غير المتصل. ولا يتطلب التسجيل، ولا يفعّل Unity Gaming Services أو Game Center أو Firebase أو رفع بيانات التحليلات أو الأعطال أو شبكات الإعلانات الفعلية أو المشتريات داخل التطبيق."
+          ],
+          "items": []
+        },
+        {
+          "id": "local-data",
+          "title": "بيانات اللعبة المحفوظة على جهازك",
+          "paragraphs": [
+            "تحفظ اللعبة تقدمك في مساحة تخزين التطبيق لتتمكن من متابعة اللعب. ويشمل ذلك المراحل المفتوحة والنتائج والنجوم والعملات والبلورات والقلوب ومواعيد تعبئتها وأعداد الأدوات وسجل الإنجازات والمكافآت اليومية وحالة التدريب والصورة الرمزية المختارة واللغة وإعدادات الصوت والتلميحات والاهتزاز والحركة والمحاولة الحالية.",
+            "تُحفظ أيضاً عدادات اللعب والأوقات المستخدمة للمكافآت والاستعادة، ونسخة احتياطية سابقة من ملف الحفظ. تُستخدم هذه السجلات لتشغيل اللعبة. ولا يرسل هذا الإصدار ملف الحفظ إلى الناشر أو إلى خدمة ترتيب عبر الإنترنت."
+          ],
+          "items": []
+        },
+        {
+          "id": "not-collected",
+          "title": "الأذونات والتتبّع",
+          "paragraphs": [
+            "لا تطلب اللعبة الوصول إلى جهات الاتصال أو الموقع الدقيق أو الصور أو الميكروفون أو الكاميرا من أجل اللعب. ولا يقرأ الإصدار غير المتصل معرّفاً إعلانياً، ولا يتتبّع نشاطك عبر تطبيقات الشركات الأخرى أو مواقعها.",
+            "لا تضيف GemGarden إعلانات أو تحليلات أو ملفات تعريف ارتباط أو نصوص تتبع إلى هذه الصفحات الثابتة. تغيير اللغة يفتح رابط صفحة عادي ولا ينشئ ملف تفضيل للغة. ويظل مزوّد الاستضافة يعالج معلومات الاتصال المعتادة كما هو موضح أدناه."
+          ],
+          "items": []
+        },
+        {
+          "id": "support-data",
+          "title": "إذا تواصلت معنا",
+          "paragraphs": [
+            "أنت تختار ما تتضمنه رسالة الدعم. وقد تحتوي الرسالة على بريدك الإلكتروني واسمك ونوع الجهاز وإصدار التطبيق ووصف المشكلة وأي مرفق ترسله. نستخدمها للرد والتحقق من المشكلة وحماية الخدمة من إساءة الاستخدام. لا ترسل كلمات مرور أو بيانات دفع أو معلومات حساسة لا تتعلق بالمشكلة.",
+            "وسيلة الدعم: gemgarden60@gmail.com. مدة الاحتفاظ برسائل الدعم: تُحتفظ رسائل الدعم فقط ما دامت لازمة للرد على الطلب أو التحقيق في المشكلة المبلّغ عنها أو حماية الخدمة أو الوفاء بالتزام قانوني منطبق. تعتمد المدة على المشكلة وتلك الالتزامات؛ وتُحذف الرسائل أو تُزال هويتها عند انتهاء الحاجة إليها. يمكنك طلب إزالتها عبر عنوان الدعم."
+          ],
+          "items": []
+        },
+        {
+          "id": "website-hosting",
+          "title": "استضافة الموقع وخدمات المنصة",
+          "paragraphs": [
+            "يحتاج المتصفح إلى إرسال معلومات طلب عادية، مثل عنوان الإنترنت ومعلومات المتصفح، إلى المستضيف لعرض الموقع. يستضيف هذا الموقع GitHub Pages. تسجّل GitHub عناوين IP للزوار لأغراض الأمان، بما في ذلك الزيارات دون تسجيل الدخول إلى GitHub. تتحكم GitHub في بنية الاستضافة ومواقع المعالجة والاحتفاظ وفق بيان الخصوصية العام لديها. لا تحدد وثائق Pages العامة مدة ثابتة للاحتفاظ بالسجلات، ولا تضبط GemGarden هذه المدة. لا يلزم حساب GitHub لقراءة هذه الصفحات.",
+            "تدير Apple وGoogle ومزوّد بريدك ومزوّد النسخ الاحتياطي خدماتها وفق سياساتها الخاصة. وقد يضمّن نظام التشغيل بيانات التطبيق في النسخ الاحتياطية بحسب إعداداتك. وهذه خدمات منفصلة عن حساب حديقة الجواهر أو حفظ سحابي يديره الناشر."
+          ],
+          "items": []
+        },
+        {
+          "id": "optional-services",
+          "title": "الخدمات الاختيارية غير مفعّلة",
+          "paragraphs": [
+            "لا تتوفر الميزات عبر الإنترنت في الإصدار الموضّح هنا. ويعمل تقدمك وسجلاتك الشخصية على الجهاز دون الاتصال بهذه الخدمات.",
+            "إذا فعّل إصدار لاحق الحسابات أو الملفات الشخصية على الخادم أو الإعدادات البعيدة أو الترتيب أو الأصدقاء، فسنحدّث هذه السياسة والإفصاحات داخل التطبيق أولاً لتحديد البيانات والمزوّدين والغرض ومدد الاحتفاظ وآلية الحذف. ولا ينبغي اعتبار Firebase أو Unity Gaming Services أو Game Center خدمات عاملة في هذا الإصدار."
+          ],
+          "items": []
+        },
+        {
+          "id": "sharing",
+          "title": "المشاركة والأمان",
+          "paragraphs": [
+            "لا تبيع اللعبة غير المتصلة تقدمك المحلي، ولا ترسله إلى شركاء إعلانات. ويعالج مستضيف الموقع ومزوّد بريد الدعم اللذان يتم اختيارهما الطلبات أو الرسائل اللازمة لتقديم تلك الخدمات.",
+            "تساعد مساحة تخزين التطبيق وحماية الجهاز في تقييد الوصول إلى بياناتك. تتحقق بصمات ملف الحفظ من سلامته، لكنها ليست تشفيراً. احمِ جهازك ونسخك الاحتياطية؛ فلا يوجد نظام يضمن الأمان المطلق."
+          ],
+          "items": []
+        },
+        {
+          "id": "retention",
+          "title": "الاحتفاظ والإزالة",
+          "paragraphs": [
+            "يبقى التقدم المحلي إلى أن تزيل البيانات المخزنة للتطبيق أو يزيلها نظام التشغيل. وقد تعيد استعادة نسخة احتياطية لاحقاً تقدماً سابقاً. لا نستطيع قراءة ملف حفظ موجود على جهازك فقط أو مسحه عن بُعد.",
+            "تشرح صفحة إزالة البيانات الخطوات بحسب الجهاز. ولا يؤدي حذف البيانات المحلية إلى حذف حساب مستقل لدى المنصة أو حساب عبر الإنترنت استُخدم في إصدار آخر."
+          ],
+          "items": []
+        },
+        {
+          "id": "rights",
+          "title": "خياراتك وطلبات الخصوصية",
+          "paragraphs": [
+            "يمكنك تغيير تفضيلات اللعبة دون إنشاء حساب. بحسب القانون الذي ينطبق عليك، قد تكون لك حقوق في الوصول إلى معلوماتك الشخصية أو تصحيحها أو حذفها أو تقييد معالجتها أو الاعتراض عليها، أو تقديم شكوى إلى جهة حماية الخصوصية المختصة.",
+            "بالنسبة إلى المعلومات التي أرسلتها إلينا، تواصل عبر gemgarden60@gmail.com. وقد نحتاج إلى معلومات متناسبة للتحقق من الطلب. لا نستطيع استرجاع بيانات موجودة على جهازك فقط ولم تُرسل إلينا."
+          ],
+          "items": []
+        },
+        {
+          "id": "audience",
+          "title": "الفئة العمرية والأطفال",
+          "paragraphs": [
+            "تستهدف Gem Garden جمهوراً واسعاً من جميع الأعمار، بما في ذلك الأطفال والعائلات. قد يحتاج الأطفال الأصغر سناً إلى مساعدة ولي الأمر في القراءة والتخطيط لحل الألغاز. لم تُمنح اللعبة تصنيفات عمرية من المتاجر بعد؛ وسيعكس التصنيف المعروض في كل متجر مراجعة المحتوى والقواعد الإقليمية.",
+            "لا تطلب اللعبة غير المتصلة تاريخ ميلاد أو تسجيلاً أو معلومات تواصل أو إذناً للوصول إلى جهات اتصال الطفل أو الكاميرا أو الميكروفون أو الموقع. ولا تتضمن إعلانات فعلية أو مشتريات أو دردشة أو ملفات عامة للاعبين. ينبغي أن يتولى ولي الأمر رسائل الدعم والمواقع الخارجية للأطفال الأصغر سناً. يرجى عدم إرسال اسم الطفل الكامل أو مدرسته أو صورته أو أي معلومات شخصية غير لازمة؛ وتواصل معنا إذا أرسل طفل معلومات ترغب في إزالتها."
+          ],
+          "items": []
+        },
+        {
+          "id": "changes",
+          "title": "التغييرات والتواصل",
+          "paragraphs": [
+            "سنحدّث تاريخ السريان عند تغيير السياسة، ونقدّم أي إشعار مطلوب قبل تغيير ممارسات معالجة البيانات. يتطلب تفعيل خدمة اختيارية عبر الإنترنت مراجعة جديدة للسياسة وإفصاحات المتجر.",
+            "الناشر: GemGarden. التواصل بشأن الخصوصية: gemgarden60@gmail.com."
+          ],
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "terms",
+      "language": "ar",
+      "title": "شروط الاستخدام",
+      "summary": "شروط الاستمتاع بحديقة الجواهر واستخدام صفحات معلومات اللاعب.",
+      "sections": [
+        {
+          "id": "agreement",
+          "title": "عن هذه الشروط",
+          "paragraphs": [
+            "تنطبق هذه الشروط على حديقة الجواهر بالإصدار 1.8.0 وصفحات معلوماتها، المقدّمة من GemGarden. تاريخ السريان: 2026-10-19. اقرأ سياسة الخصوصية لمعرفة كيفية التعامل مع البيانات.",
+            "استخدم اللعبة وفق القانون المنطبق وشروط المتجر الذي حصلت عليها منه. إذا لم تستطع الموافقة على هذه الشروط، فلا تستخدم اللعبة. لا يلغي أي نص هنا حقوقاً لا يسمح القانون باستبعادها."
+          ],
+          "items": []
+        },
+        {
+          "id": "permission",
+          "title": "الإذن باللعب",
+          "paragraphs": [
+            "تحصل على إذن شخصي ومحدود لتثبيت نسخة مصرّح بها من اللعبة واللعب بها. ولا تنتقل إليك ملكية اللعبة أو الرسومات أو الصوت أو البرمجيات. وتظل المكوّنات مفتوحة المصدر خاضعة لتراخيصها الخاصة.",
+            "لا توزّع نسخاً غير مصرّح بها، ولا تنتحل صفة الناشر، ولا تهاجم الخدمات أو تتجاوز وسائل الحماية التقنية. وتظل الأنشطة التي يسمح بها القانون المنطبق أو ترخيص مفتوح المصدر صراحةً مسموحة.",
+            "بالنسبة إلى النسخة التي تُنزّل من App Store، يسري ترخيص التطبيقات القياسي من Apple ما لم يُقدّم ترخيص خاص معتمد عبر المتجر. تكمّل هذه الشروط شروط المتجر المنطبقة، ولا تستبدلها أو تنتقص من حقوق المستهلك الإلزامية."
+          ],
+          "items": []
+        },
+        {
+          "id": "audience",
+          "title": "من يمكنه اللعب",
+          "paragraphs": [
+            "تستهدف Gem Garden جمهوراً واسعاً من جميع الأعمار، بما في ذلك الأطفال والعائلات. قد يحتاج الأطفال الأصغر سناً إلى مساعدة ولي الأمر في القراءة والتخطيط لحل الألغاز. لم تُمنح اللعبة تصنيفات عمرية من المتاجر بعد؛ وسيعكس التصنيف المعروض في كل متجر مراجعة المحتوى والقواعد الإقليمية.",
+            "إذا لم تكن مخوّلاً قانونياً للموافقة على هذه الشروط بنفسك، فيجب أن يراجع ولي أمرك استخدامها ويوافق عليه حيث يقتضي القانون ذلك."
+          ],
+          "items": []
+        },
+        {
+          "id": "virtual-items",
+          "title": "التقدم والعناصر الافتراضية",
+          "paragraphs": [
+            "العملات والبلورات والقلوب والأدوات والنجوم والإنجازات عناصر للعب. وهي ليست أموالاً، ولا يمكن استبدالها بنقود أو تداولها خارج اللعبة.",
+            "يستخدم المتجر الحالي عملة داخل اللعبة فقط. المشتريات بالأموال الحقيقية والاشتراكات والإعلانات المقدّمة من الشبكات معطّلة. ومحاكاة المكافآت في إصدارات التطوير ميزة اختبار وليست عرضاً مدفوعاً.",
+            "يُحفظ التقدم محلياً في هذا الإصدار. وقد تؤثر إزالة بيانات التطبيق أو فقدان الجهاز أو استعادة نسخة احتياطية مختلفة في التقدم؛ فلا توجد خدمة استعادة سحابية يديرها الناشر في الإصدار غير المتصل."
+          ],
+          "items": []
+        },
+        {
+          "id": "fair-play",
+          "title": "اللعب النزيه والخدمات المستقبلية",
+          "paragraphs": [
+            "العب بنزاهة واحترم الآخرين إذا أصبحت الخدمات عبر الإنترنت متاحة في إصدار لاحق. لا ترسل نتائج مزوّرة، ولا تُسئ استخدام هوية شخص آخر أو تستخدم خدمة لمضايقة الآخرين.",
+            "الحسابات والترتيب والأصدقاء عبر الإنترنت معطّلة حالياً. ستُقدّم شروط إضافية وإشعارات واضحة قبل تفعيل خدمة تحتاج إليها في إصدار لاحق."
+          ],
+          "items": []
+        },
+        {
+          "id": "updates",
+          "title": "التحديثات والتوافر",
+          "paragraphs": [
+            "قد نقدّم تحديثات لتحسين اللعبة أو إصلاحها. وقد تتغير الميزات والموازنة مع مراعاة حقوق المستهلك المنطبقة. ولا نعد بدعم كل جهاز أو إصدار نظام تشغيل إلى أجل غير محدد.",
+            "منصات الأطراف الأخرى والمتاجر والنسخ الاحتياطية للجهاز خارج سيطرتنا. تصف صفحات المعلومات الميزات المتاحة في الإصدار الذي تغطيه."
+          ],
+          "items": []
+        },
+        {
+          "id": "responsibility",
+          "title": "المسؤولية وحقوق المستهلك",
+          "paragraphs": [
+            "استخدم اللعبة والموقع بمسؤولية. وبالقدر الذي يسمح به القانون المنطبق، يُقدّمان بحسب التوافر دون وعد بتشغيل متواصل أو خالٍ من الأخطاء.",
+            "لا تستبعد هذه الشروط المسؤولية أو وسائل الإنصاف التي لا يجوز قانوناً استبعادها، بما فيها الحقوق الإلزامية المتعلقة بعيوب المحتوى الرقمي."
+          ],
+          "items": []
+        },
+        {
+          "id": "law",
+          "title": "القانون المنطبق",
+          "paragraphs": [
+            "تخضع هذه الشروط للقانون المنطبق، بما في ذلك أي حماية إلزامية للمستهلك والخصوصية في مكان إقامتك. ولا تختار هذه الشروط دولة بعينها أو محكمة حصرية، ولا تحد من حق لا يسمح القانون باستبعاده.",
+            "تواصل عبر gemgarden60@gmail.com بشأن هذه الشروط أو أي مشكلة في اللعبة."
+          ],
+          "items": []
+        },
+        {
+          "id": "changes",
+          "title": "تغييرات الشروط",
+          "paragraphs": [
+            "ستنعكس التغييرات الجوهرية في تاريخ السريان، وسيُبلّغ بها حسبما يقتضي القانون. راجع الشروط التي تنطبق على الإصدار الذي تستخدمه."
+          ],
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "language": "ar",
+      "title": "الدعم",
+      "summary": "إجابات سريعة والمعلومات المناسبة عندما تحتاج إلى المساعدة.",
+      "sections": [
+        {
+          "id": "contact",
+          "title": "التواصل مع دعم حديقة الجواهر",
+          "paragraphs": [
+            "وسيلة الدعم: gemgarden60@gmail.com.",
+            "اذكر إصدار التطبيق وطراز iPhone أو جهاز Android وإصدار النظام ووصفاً موجزاً لما حدث. يمكنك إرفاق لقطة شاشة عند الحاجة بعد إزالة المعلومات الشخصية. ينبغي أن يتواصل ولي الأمر مع الدعم نيابةً عن الطفل الصغير. لا ترسل كلمة مرور أو بطاقة دفع أو رمز مصادقة أو معلومات غير لازمة عن طفل."
+          ],
+          "items": []
+        },
+        {
+          "id": "progress",
+          "title": "التقدم والألعاب المحفوظة",
+          "paragraphs": [
+            "يُحفظ التقدم على الجهاز. ارجع إلى الرئيسية أو أوقف المحاولة مؤقتاً قبل إغلاقها حتى تتمكن اللعبة من حفظ الحالة بشكل طبيعي. راجع إعدادات النسخ الاحتياطي قبل حذف التطبيق أو مسح التخزين.",
+            "لا تتوفر خدمة سحابية يديرها الناشر لاستعادة الحفظ في هذا الإصدار. ولا نستطيع ضمان استعادة ملف حُذف من الجهاز ومن نسخه الاحتياطية."
+          ],
+          "items": []
+        },
+        {
+          "id": "sound",
+          "title": "الصوت والتلميحات والحركة",
+          "paragraphs": [
+            "افتح الإعدادات لضبط مستوى الموسيقى والأصوات كلٍّ على حدة، وتفعيل الاهتزاز أو إيقافه، وتغيير تأخير التلميحات أو إيقافها، وتقليل الحركة. المستوى الافتراضي للموسيقى والأصوات هو ٣٠٪.",
+            "على iPhone يمكن أن يعمل صوت اللعبة أثناء تفعيل الوضع الصامت. ويظل مستوى صوت الجهاز وجهاز الصوت المتصل وإعدادات النظام مؤثرة في ما تسمعه."
+          ],
+          "items": []
+        },
+        {
+          "id": "lives",
+          "title": "القلوب والمكافآت والأدوات",
+          "paragraphs": [
+            "تتجدد القلوب مع الوقت حتى الحد الأقصى البالغ خمسة. ويعني مؤشر القلوب الممتلئة أنك لا تحتاج إلى تعبئة أخرى. يستخدم المتجر عملة داخل اللعبة في هذا الإصدار.",
+            "اضغط على الأداة المحددة مرة أخرى لإلغاء تحديدها. عندما لا يتوفر مزوّد للمكافآت، لا يُعرض إعلان فعلي. وقد تستخدم إصدارات التطوير محاكاة واضحة مدتها ثلاث ثوانٍ للاختبار."
+          ],
+          "items": []
+        },
+        {
+          "id": "language",
+          "title": "اللغة وإمكانية الوصول",
+          "paragraphs": [
+            "تتبع اللغة الافتراضية لغة الجهاز إذا كانت مدعومة، وتُستخدم الإنجليزية للغات الأخرى. ويمكنك اختيار العربية أو الإنجليزية من الإعدادات.",
+            "تدعم الواجهة الوضع العمودي والمناطق الآمنة وتقليل الحركة. أخبرنا بطراز الجهاز واللغة إذا لم تظهر النصوص أو عناصر التحكم ضمن مساحاتها بشكل صحيح."
+          ],
+          "items": []
+        },
+        {
+          "id": "online",
+          "title": "الترتيب والحسابات عبر الإنترنت",
+          "paragraphs": [
+            "تعمل السجلات الشخصية دون اتصال. أما Unity Gaming Services وGame Center والخادم الاختياري المبني على Firebase فهي معطّلة في هذا الإصدار، ولذلك لا تتوفر سجلات الأصدقاء أو الترتيب العالمي عبر الإنترنت.",
+            "سيتضمن أي إصدار لاحق للخدمات تعليمات الاتصال والحذف الخاصة به. لا ترسل بيانات اعتماد أو أموالاً إلى شخص يدّعي قدرته على تفعيل خدمة غير متاحة."
+          ],
+          "items": []
+        },
+        {
+          "id": "data",
+          "title": "إزالة البيانات",
+          "paragraphs": [
+            "راجع صفحة إزالة البيانات للاطلاع على إرشادات التخزين المحلي والنسخ الاحتياطية. يكون مسح البيانات المحلية نهائياً ما لم تُعدها نسخة احتياطية مستقلة. لا يرسل هذا الموقع حالياً طلب حذف حساب عبر الإنترنت، ولا ينشئ تذكرة دعم تلقائياً."
+          ],
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "account-deletion",
+      "language": "ar",
+      "title": "إزالة البيانات وحذف الحساب",
+      "summary": "اعرف الفرق بين إزالة تقدم هذا الجهاز وحذف حساب عبر الإنترنت.",
+      "sections": [
+        {
+          "id": "current-release",
+          "title": "يستخدم هذا الإصدار تقدماً محلياً",
+          "paragraphs": [
+            "لا ينشئ الإصدار غير المتصل من حديقة الجواهر حساباً عبر الإنترنت يديره الناشر. وتكون Unity Gaming Services وGame Center والخدمات الاختيارية المبنية على Firebase معطّلة. ولا يوجد حساب سحابي نشط ينشئه هذا الإصدار لكي تحذفه هذه الصفحة.",
+            "تقدّم هذه الصفحة تعليمات للإزالة، وليست نموذجاً يرسل طلب حذف. وللمعلومات التي أرسلتها عبر الدعم، استخدم وسيلة التواصل الموثّقة الموضحة أدناه."
+          ],
+          "items": []
+        },
+        {
+          "id": "iphone",
+          "title": "إزالة البيانات المحلية على iPhone",
+          "paragraphs": [
+            "من إعدادات iPhone افتح «عام»، ثم «مساحة تخزين iPhone»، ثم حديقة الجواهر، واختر «حذف التطبيق» وأكّد الحذف. يحتفظ خيار «إلغاء تحميل التطبيق» بالمستندات والبيانات، ولا يعادل حذفها.",
+            "تزيل هذه العملية تقدم هذا الجهاز ونتائجه ونجومه وعملاته وأدواته وإنجازاته وإعداداته والمحاولة المحفوظة. راجع إعدادات النسخ الاحتياطية بشكل مستقل؛ فقد تعيد استعادة نسخة للجهاز بيانات سابقة."
+          ],
+          "items": []
+        },
+        {
+          "id": "android",
+          "title": "إزالة البيانات المحلية على Android",
+          "paragraphs": [
+            "من إعدادات Android افتح «التطبيقات»، ثم حديقة الجواهر، ثم «التخزين» أو «التخزين وذاكرة التخزين المؤقت»، واختر «محو مساحة التخزين» أو «مسح البيانات». تختلف المسميات بحسب الجهاز. ويمكنك أيضاً إلغاء تثبيت التطبيق ومراجعة إعدادات النسخ الاحتياطي في Android.",
+            "تؤدي إزالة البيانات المحلية إلى إعادة ضبط التقدم والتفضيلات على ذلك الجهاز. وقد تحتفظ نسخة النظام الاحتياطية أو عملية نقل البيانات بنسخة مستقلة أو تستعيدها."
+          ],
+          "items": []
+        },
+        {
+          "id": "online-accounts",
+          "title": "الإزالة المحلية ليست حذفاً سحابياً",
+          "paragraphs": [
+            "لا يؤدي تسجيل الخروج أو إلغاء التثبيت أو مسح ملف محلي أو تغيير اسم اللاعب وحده إلى حذف حساب بعيد أو نتيجة منشورة أو علاقة صداقة.",
+            "إذا استخدمت إصداراً مفعّلاً عبر الإنترنت، فتواصل عبر gemgarden60@gmail.com وحدد المزوّد ومعرّف اللاعب إن توفرا. لا ترسل كلمات مرور أو رموز دخول. لا يوفّر تكامل UGS المشمول حالياً مسار حذف كاملاً يشمل Authentication وLeaderboards وFriends؛ ويجب أن يبقى معطّلاً حتى تُنفّذ آلية الحذف ويُفصح عنها.",
+            "يجب أن تحذف آلية Firebase المستقبلية بيانات اللاعب المرتبطة على الخادم، إضافة إلى هويته الموثّقة. وهي غير مفعّلة في هذا الإصدار. ولا يمكن للتطبيق حذف حسابك الأساسي لدى Apple أو Google."
+          ],
+          "items": []
+        },
+        {
+          "id": "support-information",
+          "title": "إزالة معلومات أُرسلت إلى الدعم",
+          "paragraphs": [
+            "تواصل عبر gemgarden60@gmail.com لطلب إزالة معلومات سبق أن أرسلتها. أرفق فقط ما يلزم لتحديد المحادثة. وقد نطلب تحققاً متناسباً قبل تنفيذ الطلب.",
+            "تُحتفظ رسائل الدعم فقط ما دامت لازمة للرد على الطلب أو التحقيق في المشكلة المبلّغ عنها أو حماية الخدمة أو الوفاء بالتزام قانوني منطبق. تعتمد المدة على المشكلة وتلك الالتزامات؛ وتُحذف الرسائل أو تُزال هويتها عند انتهاء الحاجة إليها. يمكنك طلب إزالتها عبر عنوان الدعم. سيُوضّح في الرد أي احتفاظ تفرضه التزامات قانونية أو أسباب أمنية محددة، وفق القانون المنطبق. ولا يُعتمد استثناء شامل للاحتفاظ بالبيانات."
+          ],
+          "items": []
+        },
+        {
+          "id": "before-removal",
+          "title": "قبل إزالة البيانات",
+          "paragraphs": [],
+          "items": [
+            "تؤثر الإزالة المحلية في التقدم والمحاولات المحفوظة، وليس في تفضيلات العرض فقط.",
+            "قد تتضمن نسخة احتياطية بيانات أقدم؛ راجعها مع مزوّد المنصة بشكل مستقل.",
+            "لا توجد مشتريات فعلية أو اشتراكات نشطة في هذا الإصدار.",
+            "لا تفترض أن إلغاء التثبيت يحذف حساباً استُخدم في إصدار آخر مفعّل عبر الإنترنت."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "credits",
+      "language": "ar",
+      "title": "الاعتمادات وإشعارات الأطراف الأخرى",
+      "summary": "الرسومات والأدوات والمكتبات المستخدمة في حديقة الجواهر.",
+      "sections": [
+        {
+          "id": "original-work",
+          "title": "اللعبة ورسوماتها الأصلية",
+          "paragraphs": [
+            "أُنشئت آليات اللعب والواجهات والأيقونات المتجهة القابلة لإعادة الاستخدام والصوت لهذا المشروع. كما أُنشئت لوحات البيئات والشخصية المرافقة والعنوان المرسوم باستخدام أدوات توليد الصور للمشروع؛ وحُفظت أوصاف التوليد ومصادر الأصول ضمن الشيفرة المصدرية.",
+            "لا تُستخدم الصورة المرجعية كخلفية لقطة شاشة أو كطبقة واجهة مخفية. لوحات العوالم العشرين وصور الحرّاس أصول مستقلة قابلة لإعادة الاستخدام."
+          ],
+          "items": []
+        },
+        {
+          "id": "unity",
+          "title": "محرك Unity وحزمه",
+          "paragraphs": [
+            "تستخدم اللعبة محرك Unity وحزمتي uGUI و2D Sprite وفق شروط Unity المنطبقة. أما NUnit وUnity Test Framework فهما من أدوات التطوير والاختبار، وليستا ميزتين للاعب.",
+            "تتوفر حزم Unity Authentication وLeaderboards وFriends وServices Core وWire الاختيارية لميزات مستقبلية تُضبط عبر الإنترنت. وتبقى معطّلة في الإصدار الحالي. تُحفظ إشعارات الحزم ذات الصلة ضمن المشروع."
+          ],
+          "items": []
+        },
+        {
+          "id": "open-source",
+          "title": "المكوّنات مفتوحة المصدر",
+          "paragraphs": [
+            "تتضمن Newtonsoft.Json والمكوّنات المرتبطة بها برمجيات مرخّصة وفق MIT. وتتضمن حزم خدمات Unity إشعارات إضافية لمكوّنات مثل MiniJson وwebsocket-sharp وunity-websocket-webgl عند توزيعها. يحتفظ المشروع بإشعارات الحزم المثبّتة.",
+            "خطا اللعبة هما Lilita One Regular وNoto Sans Arabic Bold، ويوزّعان وفق SIL Open Font License 1.1. وتُرفق إشعارات الحقوق والتراخيص الأصلية مع اللعبة وهذا الموقع."
+          ],
+          "items": []
+        },
+        {
+          "id": "website",
+          "title": "هذا الموقع",
+          "paragraphs": [
+            "تستخدم هذه الصفحات نسخاً محلية من رسومات حديقة الجواهر وخطوطها الأصلية. ولا يلزم لعرضها مزوّد خطوط بعيد أو برنامج إعلانات أو مكتبة تحليلات أو تضمين من شبكة اجتماعية.",
+            "صُغّرت نسخ الصور الخاصة بالموقع أو ضُغطت لتسهيل تحميلها. وتظل أصول اللعبة ومصادرها القابلة للتحرير منفصلة."
+          ],
+          "items": []
+        },
+        {
+          "id": "platforms",
+          "title": "المنصات والخدمات الاختيارية",
+          "paragraphs": [
+            "يستخدم Game Center إطار النظام الخاص بـApple، وتستخدم نسختا Android وiOS واجهات المنصتين. ولا تعني هذه الإشارات اعتماد اللعبة من Apple أو Google أو Unity.",
+            "العمل على خادم Firebase اختياري ومعطّل. ولا تفعّل اللعبة الحالية Firebase Analytics أو Crashlytics أو الإعلانات الفعلية أو المشتريات بالأموال الحقيقية. وتخضع خدمات الأطراف الأخرى لشروطها عند تفعيلها في إصدار يخضع لمراجعة مستقلة."
+          ],
+          "items": []
+        }
+      ]
+    }
+  ]
+}

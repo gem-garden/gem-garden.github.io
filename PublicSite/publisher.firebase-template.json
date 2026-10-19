@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "appVersion": "1.8.0",
+  "releaseProfile": "firebase-rankings",
+  "publisherName": "",
+  "supportEmail": "",
+  "baseUrl": "",
+  "jurisdiction": "",
+  "effectiveDate": "",
+  "minimumAge": null,
+  "childrenAudience": null,
+  "audienceStatementEn": "",
+  "audienceStatementAr": "",
+  "supportRetentionDays": null,
+  "hostingProvider": "",
+  "hostingRegion": "",
+  "hostingLogRetentionDays": null,
+  "hostingDescriptionEn": "",
+  "hostingDescriptionAr": "",
+  "reviewed": false,
+  "verified": {
+    "publisherIdentity": false,
+    "supportChannel": false,
+    "domainOwnership": false,
+    "jurisdiction": false,
+    "audience": false,
+    "childrenSafeguards": false,
+    "privacyTerms": false,
+    "hosting": false
+  },
+  "services": {
+    "unityGamingServices": false,
+    "gameCenter": false,
+    "firebase": true,
+    "analytics": false,
+    "crashUploads": false,
+    "rewardedAds": false,
+    "inAppPurchases": false
+  },
+  "storeLinks": {
+    "appStore": "",
+    "googlePlay": ""
+  },
+  "firebase": {
+    "projectId": "",
+    "region": "us-central1",
+    "functionName": "gemGardenApi",
+    "nativePlatforms": [
+      "ios",
+      "android"
+    ],
+    "iosConfigPath": "Assets/GoogleService-Info.plist",
+    "iosBundleId": "",
+    "androidConfigPath": "Assets/google-services.json",
+    "androidPackageName": "",
+    "firestoreLocation": "",
+    "platformLogRetentionDays": null,
+    "platformLogDescriptionEn": "",
+    "platformLogDescriptionAr": "",
+    "backupStatementEn": "",
+    "backupStatementAr": "",
+    "inactiveAccountStatementEn": "",
+    "inactiveAccountStatementAr": "",
+    "deletionResponseStatementEn": "",
+    "deletionResponseStatementAr": "",
+    "verified": {
+      "nativeConfiguration": false,
+      "deployment": false,
+      "appCheck": false,
+      "deletionWorkflow": false,
+      "retention": false,
+      "platformLogs": false,
+      "backups": false,
+      "inactiveAccounts": false,
+      "externalDeletion": false
+    }
+  }
+}

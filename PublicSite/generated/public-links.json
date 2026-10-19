@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "isDraft": false,
+  "baseUrl": "https://gem-garden.github.io",
+  "links": [
+    {
+      "id": "home",
+      "language": "en",
+      "url": "https://gem-garden.github.io/en/"
+    },
+    {
+      "id": "privacy",
+      "language": "en",
+      "url": "https://gem-garden.github.io/en/privacy/"
+    },
+    {
+      "id": "terms",
+      "language": "en",
+      "url": "https://gem-garden.github.io/en/terms/"
+    },
+    {
+      "id": "support",
+      "language": "en",
+      "url": "https://gem-garden.github.io/en/support/"
+    },
+    {
+      "id": "account-deletion",
+      "language": "en",
+      "url": "https://gem-garden.github.io/en/account-deletion/"
+    },
+    {
+      "id": "credits",
+      "language": "en",
+      "url": "https://gem-garden.github.io/en/credits/"
+    },
+    {
+      "id": "home",
+      "language": "ar",
+      "url": "https://gem-garden.github.io/ar/"
+    },
+    {
+      "id": "privacy",
+      "language": "ar",
+      "url": "https://gem-garden.github.io/ar/privacy/"
+    },
+    {
+      "id": "terms",
+      "language": "ar",
+      "url": "https://gem-garden.github.io/ar/terms/"
+    },
+    {
+      "id": "support",
+      "language": "ar",
+      "url": "https://gem-garden.github.io/ar/support/"
+    },
+    {
+      "id": "account-deletion",
+      "language": "ar",
+      "url": "https://gem-garden.github.io/ar/account-deletion/"
+    },
+    {
+      "id": "credits",
+      "language": "ar",
+      "url": "https://gem-garden.github.io/ar/credits/"
+    }
+  ]
+}
