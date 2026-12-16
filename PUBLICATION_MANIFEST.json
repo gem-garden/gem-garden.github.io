@@ -184,15 +184,21 @@
       "source": "PublicSite/content/legal-content.json"
     },
     {
+      "path": "PublicSite/content/offline-ads.json",
+      "sha256": "22b28931a608baa87ba6980be9944bda0d4529aaa46460e73803112985565019",
+      "bytes": 18477,
+      "source": "PublicSite/content/offline-ads.json"
+    },
+    {
       "path": "PublicSite/generated/build-report.json",
-      "sha256": "bc6b47d91b3d0f8887ff19c9e55b0ac0ab8599fb3e174b6444edf35bb59cea70",
+      "sha256": "244dde26283f5257a00f3779cea8dd3dc0fe79660c30cdcead0be5254efda16e",
       "bytes": 224,
       "source": "PublicSite/generated/build-report.json"
     },
     {
       "path": "PublicSite/generated/legal-documents.json",
-      "sha256": "ab678c6c211699f0cf9ed8dd8be0885dfbb139537824ef201eb2aac7f32d25d5",
-      "bytes": 65262,
+      "sha256": "68a4062fbe58f88599a537c19e65eef19ba481da03f5b83aef58cdd21cf4356c",
+      "bytes": 70588,
       "source": "PublicSite/generated/legal-documents.json"
     },
     {
@@ -209,8 +215,8 @@
     },
     {
       "path": "PublicSite/publisher.json",
-      "sha256": "0e30f09218f4c89641a4e857a4392870e6b40bf91cd08e418f3348a5e9a0c02d",
-      "bytes": 3916,
+      "sha256": "cdc8cb5db5574c3a0cd7f9789e18ea8a13ef5bc0cb0bc445fa1e009bcda446ce",
+      "bytes": 3736,
       "source": "PublicSite/publisher.json"
     },
     {
@@ -221,26 +227,26 @@
     },
     {
       "path": "PublicSite/tests/test_build_public_site.py",
-      "sha256": "9ff93c82a9be821a2b9cbeaae60061d48b7f600fb7b25ec23e32f9965d9ccc7c",
-      "bytes": 36912,
+      "sha256": "eb106d8085bb2cf22a3dd8446a386ce216783961c03aced7fdf21daa17dd1f3b",
+      "bytes": 37630,
       "source": "PublicSite/tests/test_build_public_site.py"
     },
     {
       "path": "PublicSite/tests/test_firebase_profile.py",
-      "sha256": "70c9e5eebc13c90ae9084aac9d1531bbee41f825ecf546f1beb6a9ca1156be85",
-      "bytes": 24306,
+      "sha256": "12626ee7ffdb964d057dceb6f6d67b758dd8671b48afc2b971d564180ee5b2ea",
+      "bytes": 24636,
       "source": "PublicSite/tests/test_firebase_profile.py"
     },
     {
       "path": "PublicSite/tests/test_retention_modes.py",
-      "sha256": "63005d48feb88d62c5a85780a39cf82dabce9fc7f5a48f1fc7268ad886c7b652",
-      "bytes": 16175,
+      "sha256": "96f6c305118281b542d30d73e262cd9fbe3bd1088ce48dab08bd00647088e044",
+      "bytes": 16310,
       "source": "PublicSite/tests/test_retention_modes.py"
     },
     {
       "path": "PublicSite/tests/test_standalone_export.py",
-      "sha256": "dc44b81bb5e9cfb45b6b79c0a54a9e8c8c4ea9a896f15069622e9f0088802bc3",
-      "bytes": 9729,
+      "sha256": "3a6cd3e2deea3322ab4c30ea93d747070c6feb7af53db926f25421c8d95c937c",
+      "bytes": 9988,
       "source": "PublicSite/standalone/test_standalone_export.py"
     },
     {
@@ -251,8 +257,8 @@
     },
     {
       "path": "Tools/build_public_site.py",
-      "sha256": "1e8bf5276ec54d6c2b87a38359cc722a748259868c583edb48a0353e47e3ff42",
-      "bytes": 48980,
+      "sha256": "a372be484bc130a75f8186e114320aa941fa8dbe6f3bf41cae1241fa0279b46a",
+      "bytes": 51159,
       "source": "Tools/build_public_site.py"
     },
     {
@@ -263,8 +269,8 @@
     },
     {
       "path": "Tools/verify_public_export.py",
-      "sha256": "b06c809d3c0511eda36e298c083aa27e4092e3a245a5b691287c3e211845daf6",
-      "bytes": 8486,
+      "sha256": "1ed7291c59a16c23e0f0df0da98da63db0a5b8f5ccbff395167ec17b527a992f",
+      "bytes": 8731,
       "source": "PublicSite/standalone/verify_public_export.py"
     },
     {
@@ -286,39 +292,45 @@
       "source": "Generated from reviewed public website source"
     },
     {
+      "path": "docs/app-ads.txt",
+      "sha256": "9819056e161fd8bb0904becf81371e914feb5bce34c01d7872ca4719b27c0770",
+      "bytes": 59,
+      "source": "docs/app-ads.txt"
+    },
+    {
       "path": "docs/ar/account-deletion/index.html",
-      "sha256": "8446533f4e036314832711ec393267be67e107d74d3f2e744a2dab9c160b3423",
+      "sha256": "fc874315bd1e0ed79937ba871242f1db499b3513bf545642b0b70cc8eef22cc5",
       "bytes": 9306,
       "source": "Generated from reviewed public website source"
     },
     {
       "path": "docs/ar/credits/index.html",
-      "sha256": "89e57fcb12415859fcde1a5844734f9d5f94969d66db822704e02236c798f358",
-      "bytes": 9696,
+      "sha256": "d90974b2e1b7117e3e980a85b0519b8824acb370a271e126f827591e45cd2b43",
+      "bytes": 9267,
       "source": "Generated from reviewed public website source"
     },
     {
       "path": "docs/ar/index.html",
-      "sha256": "cfa85a88e22a50188f3003257bf09bbb9a73141eadd99c245de1b58e68cca519",
-      "bytes": 7618,
+      "sha256": "14159f0a4abdd6ffe88a4d3db1d93ff9787920cfe8221d2cb35b04c12adf4730",
+      "bytes": 7854,
       "source": "Generated from reviewed public website source"
     },
     {
       "path": "docs/ar/privacy/index.html",
-      "sha256": "8bd3ed010ab5000c3039baf428665e333209b3c1ca49438a6e596357a47dcda9",
-      "bytes": 15184,
+      "sha256": "7623df289aa3516c7f5f5568acb00447734d21711ddddba8676cdf5c15aba7a3",
+      "bytes": 18387,
       "source": "Generated from reviewed public website source"
     },
     {
       "path": "docs/ar/support/index.html",
-      "sha256": "626ee488ea211c57c155e4982666f10e918949bc3d730454eab3cd1eb3165550",
-      "bytes": 8376,
+      "sha256": "b6e897ab24321dcb38b05f26f6d7a0f423ce34455ab4cc7952129cc8d843a19b",
+      "bytes": 8598,
       "source": "Generated from reviewed public website source"
     },
     {
       "path": "docs/ar/terms/index.html",
-      "sha256": "01060ec91922de84ce7be3296d3c64b7692f56e39409e0d100ba895fa77900a0",
-      "bytes": 11187,
+      "sha256": "98a7fa83ea6c69dabc1bcacbe0c0c9c5945d1c8bfb65395e5c4745be772278a9",
+      "bytes": 11117,
       "source": "Generated from reviewed public website source"
     },
     {
@@ -467,38 +479,38 @@
     },
     {
       "path": "docs/en/account-deletion/index.html",
-      "sha256": "813a20e63fb3e75c1857cfa38e6360eeb3fa4ea43899baf68e3cd664f9b20970",
+      "sha256": "e9ffe721a444eaa34aae02da3d540a63e003f9939f96ce4ba036dd9f689bfac2",
       "bytes": 7064,
       "source": "Generated from reviewed public website source"
     },
     {
       "path": "docs/en/credits/index.html",
-      "sha256": "deb77b68e1f4e9c42948213fa64efa29f3a7c62122e8ca8aa5cdc570c4717ab4",
-      "bytes": 8064,
+      "sha256": "b422381e81f25497959ff568eda6714310fda7651bc7498992781b7a3d149360",
+      "bytes": 7750,
       "source": "Generated from reviewed public website source"
     },
     {
       "path": "docs/en/index.html",
-      "sha256": "0d12da8b5a960d0e72147049dc5a6f6f89272d6583b82e69e492632009c31b45",
-      "bytes": 6179,
+      "sha256": "f2fdc1e4982d89cebb41796b32664d8120b09667ea3aecca145c724ba1d29a82",
+      "bytes": 6329,
       "source": "Generated from reviewed public website source"
     },
     {
       "path": "docs/en/privacy/index.html",
-      "sha256": "a375ca37fd9d655454ce294484ecece8f748f34479a43d597ed4cbdac059298e",
-      "bytes": 11214,
+      "sha256": "280e946cdec0c79cca7ba615a49a715e90da4fd63a84a6d6567f5d0f9b951c88",
+      "bytes": 13447,
       "source": "Generated from reviewed public website source"
     },
     {
       "path": "docs/en/support/index.html",
-      "sha256": "ff429c422521aaa1278577a9690c8707a0ac5835c49d4bf95bbd64df76e611cd",
-      "bytes": 6241,
+      "sha256": "4a83420619c5b78f13daef901fd7900f770e84674df8f9d650c52b95f5659af3",
+      "bytes": 6389,
       "source": "Generated from reviewed public website source"
     },
     {
       "path": "docs/en/terms/index.html",
-      "sha256": "304b62b58d7d5555554d8312f701397ae46b68a9d2bd434e8e788966817bed05",
-      "bytes": 8487,
+      "sha256": "064a6dfdab6fad84d5224c651bd4a715e2e7127a367c04c1c4fc606c51cd3ffd",
+      "bytes": 8450,
       "source": "Generated from reviewed public website source"
     },
     {
@@ -509,8 +521,8 @@
     },
     {
       "path": "docs/legal-documents.json",
-      "sha256": "ab678c6c211699f0cf9ed8dd8be0885dfbb139537824ef201eb2aac7f32d25d5",
-      "bytes": 65262,
+      "sha256": "68a4062fbe58f88599a537c19e65eef19ba481da03f5b83aef58cdd21cf4356c",
+      "bytes": 70588,
       "source": "Generated from reviewed public website source"
     },
     {

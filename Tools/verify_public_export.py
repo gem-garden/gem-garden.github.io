@@ -101,8 +101,12 @@ def verify_export(root):
         if name not in files:
             raise ValidationError('Required public source file missing: ' + name)
     config = json.loads((root / 'PublicSite/publisher.json').read_text(encoding='utf-8'))
-    if config.get('releaseProfile') != 'offline-default' or config.get('baseUrl', '').rstrip('/') != 'https://gem-garden.github.io' or not config.get('services') or any(value is not False for value in config['services'].values()):
-        raise ValidationError('The public all-ages release must select the reviewed offline-only configuration and canonical URL')
+    # Reviewed public profiles: offline-only, or offline play with Google AdMob rewarded ads (13+).
+    profile = config.get('releaseProfile')
+    services = config.get('services') or {}
+    expected_services = {name: profile == 'offline-ads' and name == 'rewardedAds' for name in services}
+    if profile not in ('offline-default', 'offline-ads') or config.get('baseUrl', '').rstrip('/') != 'https://gem-garden.github.io' or not services or services != expected_services:
+        raise ValidationError('The public release must select a reviewed offline or offline-ads configuration and the canonical URL')
     spec = importlib.util.spec_from_file_location('public_export_builder', root / 'Tools/build_public_site.py')
     builder = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(builder)

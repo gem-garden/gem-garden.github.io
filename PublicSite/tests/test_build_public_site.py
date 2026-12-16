@@ -15,6 +15,7 @@ from pathlib import Path
 import re
 import tempfile
 import unittest
+from unittest.mock import patch
 from urllib.parse import unquote, urljoin, urlsplit
 import xml.etree.ElementTree as ET
 
@@ -82,6 +83,15 @@ def write_config_fixture(directory, config, name="publisher-fixture.json"):
     path = Path(directory) / name
     path.write_text(json.dumps(config, ensure_ascii=False), encoding="utf-8")
     return path
+
+
+def offline_runtime_root(directory):
+    """Temporary runtime data for offline-default fixtures: no ads, purchases or online services."""
+    data = Path(directory) / "Assets/GemGarden/Resources/Data"
+    data.mkdir(parents=True, exist_ok=True)
+    (data / "monetization.json").write_text(json.dumps({"rewardedAdsEnabled": False, "purchasesEnabled": False}), encoding="utf-8")
+    (data / "leaderboards.json").write_text(json.dumps({"enabled": False, "gameCenterEnabled": False}), encoding="utf-8")
+    return patch.object(BUILDER, "ROOT", Path(directory))
 
 
 def reviewed_fixture():
@@ -370,6 +380,9 @@ class BuiltSiteTests(unittest.TestCase):
         cls.temporary = tempfile.TemporaryDirectory(prefix="gem-garden-site-tests-")
         cls.addClassCleanup(cls.temporary.cleanup)
         cls.root = Path(cls.temporary.name)
+        runtime = offline_runtime_root(cls.root / "runtime")
+        runtime.start()
+        cls.addClassCleanup(runtime.stop)
         cls.content = read_json(SITE / "content/legal-content.json")
         cls.preview_config = unverified_fixture()
         cls.release_config = reviewed_fixture()

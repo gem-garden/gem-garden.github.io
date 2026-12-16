@@ -90,15 +90,18 @@ class StandaloneExportTests(unittest.TestCase):
             self.assertEqual(website, offline)
             self.assertEqual(1, website["schemaVersion"])
             self.assertIs(False, website["isDraft"])
-            self.assertEqual("offline-default", website["releaseProfile"])
+            publisher = read_json(root / "PublicSite/publisher.json")
+            self.assertIn(website["releaseProfile"], ("offline-default", "offline-ads"))
+            self.assertEqual(publisher["releaseProfile"], website["releaseProfile"])
             self.assertEqual(EXPECTED_BASE, website["baseUrl"])
             self.assertEqual(12, len(website["documents"]))
             self.assertEqual(
                 {(language, page) for language in ("en", "ar") for page in EXPECTED_PAGES},
                 {(document["language"], document["id"]) for document in website["documents"]},
             )
-            publisher = read_json(root / "PublicSite/publisher.json")
-            self.assertEqual({name: False for name in EXPECTED_SERVICES}, publisher["services"])
+            ads = publisher["releaseProfile"] == "offline-ads"
+            self.assertEqual({name: ads and name == "rewardedAds" for name in EXPECTED_SERVICES}, publisher["services"])
+            self.assertEqual(ads, (root / "docs/app-ads.txt").is_file())
             self.assertTrue((root / "docs/.nojekyll").is_file())
 
     def test_source_or_rendered_docs_changes_fail_even_with_refreshed_manifest_hashes(self):

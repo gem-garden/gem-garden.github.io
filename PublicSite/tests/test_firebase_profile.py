@@ -9,6 +9,7 @@ import copy
 import hashlib
 import importlib.util
 import json
+import shutil
 from pathlib import Path
 import plistlib
 import tempfile
@@ -430,7 +431,10 @@ class FirebaseReleaseBuildTests(NativeFixtureTestCase):
         generated = self.root / "offline-generated"
         current = (SITE / "generated/legal-documents.json").read_bytes()
         current_artifact = json.loads(current)
-        self.assertEqual("offline-default", current_artifact["releaseProfile"])
+        self.assertEqual(SHARED.read_json(SITE / "publisher.json")["releaseProfile"], current_artifact["releaseProfile"])
+        runtime_monetization = SITE.parent / "Assets/GemGarden/Resources/Data/monetization.json"
+        if runtime_monetization.is_file():  # absent in the standalone public-site repository
+            shutil.copyfile(runtime_monetization, self.data / "monetization.json")
         self.assertIsInstance(current_artifact["isDraft"], bool)
         BUILDER.build_site(SITE / "publisher.json", output, generated, release=not current_artifact["isDraft"])
         actual = (generated / "legal-documents.json").read_bytes()

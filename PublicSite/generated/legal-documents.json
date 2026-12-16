@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "releaseProfile": "offline-default",
+  "releaseProfile": "offline-ads",
   "isDraft": false,
   "publisherName": "GemGarden",
   "supportEmail": "gemgarden60@gmail.com",
@@ -35,8 +35,8 @@
           "id": "release-status",
           "title": "About this release",
           "paragraphs": [
-            "The release described here does not require an online account. Online rankings, friends, Game Center and the optional Firebase backend are disabled. Real advertising and real-money purchases are also disabled; the shop uses in-game currency.",
-            "A development build may show a clearly labeled three-second reward simulation for testing. It is not an advertisement served by an ad network."
+            "The release described here does not require an online account. Online rankings, friends, Game Center and the optional Firebase backend are disabled, and there are no real-money purchases; the shop uses in-game currency.",
+            "You can choose to watch an optional rewarded video ad from Google AdMob to receive a booster tool or extra moves. Ads are never shown unless you tap a Watch ad button, ads are not personalised, and the game does not ask to track you. Watching an ad needs an internet connection; the rest of the game plays offline."
           ],
           "items": []
         },
@@ -60,8 +60,8 @@
           "id": "scope",
           "title": "Who this policy covers",
           "paragraphs": [
-            "This policy describes Gem Garden 1.8.0, published by GemGarden, and these public information pages. Effective date: 2026-10-19.",
-            "This policy covers the offline version. It does not require registration and does not activate Unity Gaming Services, Game Center, Firebase, analytics uploads, crash uploads, real ad networks or in-app purchases."
+            "This policy describes Gem Garden 1.8.0, published by GemGarden, and these public information pages. Effective date: 2026-12-05.",
+            "This version plays offline and does not require registration. It includes optional rewarded video ads from Google AdMob. It does not activate Unity Gaming Services, Game Center, Firebase, analytics uploads, crash uploads or in-app purchases."
           ],
           "items": []
         },
@@ -78,7 +78,7 @@
           "id": "not-collected",
           "title": "Permissions and tracking",
           "paragraphs": [
-            "The game does not request your contacts, precise location, photos, microphone or camera to play. The offline release does not read an advertising identifier or track activity across other companies' apps or websites.",
+            "The game does not request your contacts, precise location, photos, microphone or camera to play. It does not ask for permission to track you across other companies' apps or websites, so on iPhone it does not receive the advertising identifier, and its ad requests ask Google for non-personalised ads.",
             "GemGarden adds no advertising, analytics, cookies or tracking scripts to these static pages. Selecting a language follows a normal page link; it does not create a preference cookie. The hosting provider still processes ordinary connection information as explained below."
           ],
           "items": []
@@ -114,7 +114,7 @@
           "id": "sharing",
           "title": "Sharing and security",
           "paragraphs": [
-            "The offline game does not sell your local progress or send it to advertising partners. A configured website host and support-mail provider process requests or messages needed to deliver those services.",
+            "We do not sell your local progress. Your progress, scores and inventory stay on your device and are not sent to Google. When you choose to load or watch a rewarded ad, the Google Mobile Ads SDK sends the information described in the Rewarded video ads section directly to Google. A configured website host and support-mail provider process requests or messages needed to deliver those services.",
             "Local app storage and device security protect access on your device. Save checksums detect corruption; they are not encryption. Protect your device and backups. No system can guarantee absolute security."
           ],
           "items": []
@@ -141,8 +141,8 @@
           "id": "audience",
           "title": "Audience and children",
           "paragraphs": [
-            "Gem Garden is intended for a broad audience of all ages, including children and families. Younger children may need help from a parent or guardian with reading and puzzle planning. Store age ratings have not yet been assigned; the rating displayed by each store will reflect its content review and regional rules.",
-            "The offline game does not ask for a date of birth, registration, contact details or permission to access a child’s contacts, camera, microphone or location. It has no live advertising, purchases, chat or public player profiles. A parent or guardian should handle support messages and external websites for younger children. Please do not send a child’s full name, school, photograph or other unnecessary personal details; contact us if a child has sent information you want removed."
+            "Gem Garden is intended for players aged 13 and over and is rated 13+ on the App Store. It is not directed to children. The puzzles contain no violence or mature themes, and optional ads are limited to content rated for teens.",
+            "The game does not ask for a date of birth, registration, contact details or permission to access contacts, camera, microphone or location. It has no purchases, chat or public player profiles. Ads are requested for a teen audience: Google is asked to show only ads rated up to T (Teen), and ads are not personalised. Please do not send a child's full name, school, photograph or other unnecessary personal details; contact us if a child has sent information you want removed."
           ],
           "items": []
         },
@@ -152,6 +152,25 @@
           "paragraphs": [
             "We will update the effective date when this policy changes and provide any notice required before changing data practices. Enabling an optional online service requires a new review of the policy and store disclosures.",
             "Publisher: GemGarden. Privacy contact: gemgarden60@gmail.com."
+          ],
+          "items": []
+        },
+        {
+          "id": "advertising",
+          "title": "Rewarded video ads (Google AdMob)",
+          "paragraphs": [
+            "Ads are optional. An ad only starts after you tap a Watch ad button, for example when a booster tool is empty or to continue a level with extra moves. You receive the reward only when Google reports that the ad was completed. Closing an ad early gives no reward and no ad ever costs money.",
+            "To load, show and measure ads, prevent fraud and limit how often an ad repeats, the Google Mobile Ads SDK collects information from your device and sends it to Google. This can include your IP address and approximate location derived from it, device and operating-system information, an app-scoped device identifier, and ad interactions such as impressions, completions and taps. Google may also collect diagnostic information about the SDK. The game requests non-personalised ads, does not send Google your progress, name or contact details, and does not use ad data to track you across other companies' apps.",
+            "Google processes this information under its own privacy policy and its terms for partners that use Google's advertising services. You can find both on Google's privacy pages (policies.google.com)."
+          ],
+          "items": []
+        },
+        {
+          "id": "ad-choices",
+          "title": "Consent and ad privacy choices",
+          "paragraphs": [
+            "In the European Economic Area, the United Kingdom and Switzerland, Google's consent message asks for your choice before ads can be requested, and you can decline. Where US state privacy laws apply, Google's message lets you opt out of the sale or sharing of personal information.",
+            "You can review or change your choice at any time in Settings → Privacy & support → Ad privacy choices, where this option is required in your region. If you prefer not to see ads, simply do not tap Watch ad; the rest of the game is unaffected."
           ],
           "items": []
         }
@@ -167,7 +186,7 @@
           "id": "agreement",
           "title": "About these terms",
           "paragraphs": [
-            "These terms apply to Gem Garden 1.8.0 and its information pages, provided by GemGarden. Effective date: 2026-10-19. Read the Privacy policy for data handling.",
+            "These terms apply to Gem Garden 1.8.0 and its information pages, provided by GemGarden. Effective date: 2026-12-05. Read the Privacy policy for data handling.",
             "Use the game in accordance with applicable law and the terms of the store through which you obtained it. If you cannot agree to these terms, do not use the game. Nothing here removes rights that the law does not allow us to exclude."
           ],
           "items": []
@@ -186,7 +205,7 @@
           "id": "audience",
           "title": "Who may play",
           "paragraphs": [
-            "Gem Garden is intended for a broad audience of all ages, including children and families. Younger children may need help from a parent or guardian with reading and puzzle planning. Store age ratings have not yet been assigned; the rating displayed by each store will reflect its content review and regional rules.",
+            "Gem Garden is intended for players aged 13 and over and is rated 13+ on the App Store. It is not directed to children. The puzzles contain no violence or mature themes, and optional ads are limited to content rated for teens.",
             "If you cannot legally agree to these terms yourself, a parent or legal guardian must review and approve your use where required by law."
           ],
           "items": []
@@ -196,8 +215,8 @@
           "title": "Progress and virtual items",
           "paragraphs": [
             "Coins, crystals, lives, boosters, stars and achievements are game features. They are not money, have no cash redemption value and cannot be traded outside the game.",
-            "The current shop spends in-game currency only. Real-money purchases, subscriptions and served advertisements are disabled. Development reward simulations are test features, not paid offers.",
-            "Progress is stored locally in this release. Removing app data, losing a device or restoring a different backup can affect progress; there is no publisher cloud recovery service in the offline release."
+            "The shop spends in-game currency only; there are no real-money purchases or subscriptions. You may optionally watch a rewarded video ad to receive a booster tool or extra moves. Rewards depend on the ad network completing the ad, and ads are not always available.",
+            "Progress is stored locally in this release. Removing app data, losing a device or restoring a different backup can affect progress; there is no publisher cloud recovery service."
           ],
           "items": []
         },
@@ -284,8 +303,8 @@
           "id": "lives",
           "title": "Lives, rewards and tools",
           "paragraphs": [
-            "Lives regenerate over time up to the maximum of five. A full-heart indicator means another refill is not needed. The shop uses in-game currency in this release.",
-            "Tap a selected booster again to deselect it. When a rewarded provider is unavailable, no served advertisement is shown. Development builds can use a labeled three-second simulation for testing."
+            "Lives regenerate over time up to the maximum of five. A full-heart indicator means another refill is not needed. The shop uses in-game currency.",
+            "Tap a selected booster again to deselect it. When a tool is empty you can choose to watch a rewarded ad to receive one. If no ad is available (for example without internet, or before you have answered the consent message), the game says so and nothing is charged. Ad privacy choices are in Settings → Privacy & support where your region requires them."
           ],
           "items": []
         },
@@ -401,8 +420,7 @@
           "id": "unity",
           "title": "Unity runtime and packages",
           "paragraphs": [
-            "The game uses the Unity engine, uGUI and 2D Sprite packages under their applicable Unity terms. NUnit and the Unity Test Framework are development/test dependencies rather than game features.",
-            "Optional Unity Authentication, Leaderboards, Friends, Services Core and Wire packages are included for future configured online features. They remain disabled in the current release. Relevant Unity package notices are preserved with the project."
+            "The game uses the Unity engine, uGUI and 2D Sprite packages under their applicable Unity terms. NUnit and the Unity Test Framework are development/test dependencies rather than game features."
           ],
           "items": []
         },
@@ -426,10 +444,10 @@
         },
         {
           "id": "platforms",
-          "title": "Platforms and optional services",
+          "title": "Platforms and services",
           "paragraphs": [
-            "Apple Game Center uses Apple's system framework; the Android and iOS builds use their platform APIs. These references do not imply endorsement by Apple, Google or Unity.",
-            "Firebase backend work is optional and disabled. The current game does not enable Firebase Analytics, Crashlytics, served ads or real-money purchases. Third-party services have their own terms when activated in a separately reviewed release."
+            "The Android and iOS builds use their platform APIs. Optional rewarded ads use the Google Mobile Ads SDK and Google's User Messaging Platform under Google's terms. These references do not imply endorsement by Apple, Google or Unity.",
+            "The current game does not enable Firebase, Firebase Analytics, Crashlytics, Game Center, online rankings or real-money purchases."
           ],
           "items": []
         }
@@ -464,8 +482,8 @@
           "id": "release-status",
           "title": "عن هذا الإصدار",
           "paragraphs": [
-            "لا يتطلب الإصدار الموضّح هنا حساباً عبر الإنترنت. الترتيب والأصدقاء وGame Center والخادم الاختياري المبني على Firebase معطّلة. كما أن الإعلانات الفعلية والمشتريات بالأموال الحقيقية معطّلة؛ ويستخدم المتجر عملة داخل اللعبة.",
-            "قد يعرض إصدار التطوير محاكاة مكافأة واضحة مدتها ثلاث ثوانٍ لأغراض الاختبار. وهي ليست إعلاناً مقدّماً من شبكة إعلانات."
+            "لا يتطلب الإصدار الموضّح هنا حساباً عبر الإنترنت. الترتيب والأصدقاء وGame Center والخادم الاختياري المبني على Firebase معطّلة، ولا توجد مشتريات بالأموال الحقيقية؛ ويستخدم المتجر عملة داخل اللعبة.",
+            "يمكنك اختيار مشاهدة إعلان فيديو بمكافأة من Google AdMob للحصول على أداة مساعدة أو حركات إضافية. لا يُعرض أي إعلان إلا بعد الضغط على زر مشاهدة الإعلان، والإعلانات غير مخصّصة، ولا تطلب اللعبة إذناً بتتبّعك. تحتاج مشاهدة الإعلان إلى اتصال بالإنترنت، أما بقية اللعبة فتعمل دون اتصال."
           ],
           "items": []
         },
@@ -489,8 +507,8 @@
           "id": "scope",
           "title": "نطاق هذه السياسة",
           "paragraphs": [
-            "تصف هذه السياسة لعبة حديقة الجواهر بالإصدار 1.8.0، التي ينشرها GemGarden، وصفحات المعلومات هذه. تاريخ السريان: 2026-10-19.",
-            "تغطي هذه السياسة الإصدار غير المتصل. ولا يتطلب التسجيل، ولا يفعّل Unity Gaming Services أو Game Center أو Firebase أو رفع بيانات التحليلات أو الأعطال أو شبكات الإعلانات الفعلية أو المشتريات داخل التطبيق."
+            "تصف هذه السياسة لعبة حديقة الجواهر بالإصدار 1.8.0، التي ينشرها GemGarden، وصفحات المعلومات هذه. تاريخ السريان: 2026-12-05.",
+            "يعمل هذا الإصدار دون اتصال ولا يتطلب التسجيل. ويتضمن إعلانات فيديو اختيارية بمكافأة من Google AdMob. ولا يفعّل Unity Gaming Services أو Game Center أو Firebase أو رفع بيانات التحليلات أو الأعطال أو المشتريات داخل التطبيق."
           ],
           "items": []
         },
@@ -507,7 +525,7 @@
           "id": "not-collected",
           "title": "الأذونات والتتبّع",
           "paragraphs": [
-            "لا تطلب اللعبة الوصول إلى جهات الاتصال أو الموقع الدقيق أو الصور أو الميكروفون أو الكاميرا من أجل اللعب. ولا يقرأ الإصدار غير المتصل معرّفاً إعلانياً، ولا يتتبّع نشاطك عبر تطبيقات الشركات الأخرى أو مواقعها.",
+            "لا تطلب اللعبة الوصول إلى جهات الاتصال أو الموقع الدقيق أو الصور أو الميكروفون أو الكاميرا من أجل اللعب. ولا تطلب إذناً بتتبّعك عبر تطبيقات الشركات الأخرى أو مواقعها، لذلك لا تحصل على المعرّف الإعلاني في iPhone، وتطلب من Google إعلانات غير مخصّصة.",
             "لا تضيف GemGarden إعلانات أو تحليلات أو ملفات تعريف ارتباط أو نصوص تتبع إلى هذه الصفحات الثابتة. تغيير اللغة يفتح رابط صفحة عادي ولا ينشئ ملف تفضيل للغة. ويظل مزوّد الاستضافة يعالج معلومات الاتصال المعتادة كما هو موضح أدناه."
           ],
           "items": []
@@ -543,7 +561,7 @@
           "id": "sharing",
           "title": "المشاركة والأمان",
           "paragraphs": [
-            "لا تبيع اللعبة غير المتصلة تقدمك المحلي، ولا ترسله إلى شركاء إعلانات. ويعالج مستضيف الموقع ومزوّد بريد الدعم اللذان يتم اختيارهما الطلبات أو الرسائل اللازمة لتقديم تلك الخدمات.",
+            "لا نبيع تقدمك المحلي. يبقى تقدمك ونتائجك ومخزونك على جهازك ولا تُرسل إلى Google. وعندما تختار تحميل إعلان بمكافأة أو مشاهدته، ترسل حزمة Google Mobile Ads المعلومات الموضحة في قسم إعلانات الفيديو بمكافأة مباشرة إلى Google. ويعالج مستضيف الموقع ومزوّد بريد الدعم الطلبات أو الرسائل اللازمة لتقديم تلك الخدمات.",
             "تساعد مساحة تخزين التطبيق وحماية الجهاز في تقييد الوصول إلى بياناتك. تتحقق بصمات ملف الحفظ من سلامته، لكنها ليست تشفيراً. احمِ جهازك ونسخك الاحتياطية؛ فلا يوجد نظام يضمن الأمان المطلق."
           ],
           "items": []
@@ -570,8 +588,8 @@
           "id": "audience",
           "title": "الفئة العمرية والأطفال",
           "paragraphs": [
-            "تستهدف Gem Garden جمهوراً واسعاً من جميع الأعمار، بما في ذلك الأطفال والعائلات. قد يحتاج الأطفال الأصغر سناً إلى مساعدة ولي الأمر في القراءة والتخطيط لحل الألغاز. لم تُمنح اللعبة تصنيفات عمرية من المتاجر بعد؛ وسيعكس التصنيف المعروض في كل متجر مراجعة المحتوى والقواعد الإقليمية.",
-            "لا تطلب اللعبة غير المتصلة تاريخ ميلاد أو تسجيلاً أو معلومات تواصل أو إذناً للوصول إلى جهات اتصال الطفل أو الكاميرا أو الميكروفون أو الموقع. ولا تتضمن إعلانات فعلية أو مشتريات أو دردشة أو ملفات عامة للاعبين. ينبغي أن يتولى ولي الأمر رسائل الدعم والمواقع الخارجية للأطفال الأصغر سناً. يرجى عدم إرسال اسم الطفل الكامل أو مدرسته أو صورته أو أي معلومات شخصية غير لازمة؛ وتواصل معنا إذا أرسل طفل معلومات ترغب في إزالتها."
+            "Gem Garden مخصّصة للاعبين بعمر 13 عاماً فأكثر، وتصنيفها في App Store هو ‎13+‎. وهي غير موجّهة إلى الأطفال. لا تتضمن الألغاز عنفاً أو موضوعات للبالغين، وتقتصر الإعلانات الاختيارية على المحتوى المصنّف للمراهقين.",
+            "لا تطلب اللعبة تاريخ ميلاد أو تسجيلاً أو معلومات تواصل أو إذناً للوصول إلى جهات الاتصال أو الكاميرا أو الميكروفون أو الموقع. ولا تتضمن مشتريات أو دردشة أو ملفات عامة للاعبين. تُطلب الإعلانات لجمهور المراهقين: يُطلب من Google عرض الإعلانات المصنّفة حتى فئة T (المراهقين) فقط، والإعلانات غير مخصّصة. يرجى عدم إرسال اسم الطفل الكامل أو مدرسته أو صورته أو أي معلومات شخصية غير لازمة؛ وتواصل معنا إذا أرسل طفل معلومات ترغب في إزالتها."
           ],
           "items": []
         },
@@ -581,6 +599,25 @@
           "paragraphs": [
             "سنحدّث تاريخ السريان عند تغيير السياسة، ونقدّم أي إشعار مطلوب قبل تغيير ممارسات معالجة البيانات. يتطلب تفعيل خدمة اختيارية عبر الإنترنت مراجعة جديدة للسياسة وإفصاحات المتجر.",
             "الناشر: GemGarden. التواصل بشأن الخصوصية: gemgarden60@gmail.com."
+          ],
+          "items": []
+        },
+        {
+          "id": "advertising",
+          "title": "إعلانات الفيديو بمكافأة (Google AdMob)",
+          "paragraphs": [
+            "الإعلانات اختيارية. لا يبدأ الإعلان إلا بعد الضغط على زر مشاهدة الإعلان، مثلاً عند نفاد أداة مساعدة أو لمتابعة المرحلة بحركات إضافية. تحصل على المكافأة فقط عندما تُبلغ Google باكتمال الإعلان. إغلاق الإعلان مبكراً لا يمنح مكافأة، ولا يكلّف أي إعلان مالاً.",
+            "لتحميل الإعلانات وعرضها وقياسها ومنع الاحتيال والحد من تكرار الإعلان نفسه، تجمع حزمة Google Mobile Ads معلومات من جهازك وترسلها إلى Google. وقد يشمل ذلك عنوان IP والموقع التقريبي المستنتج منه، ومعلومات الجهاز ونظام التشغيل، ومعرّفاً للجهاز خاصاً بالتطبيق، والتفاعل مع الإعلانات مثل الظهور والاكتمال والنقر. وقد تجمع Google أيضاً معلومات تشخيصية عن الحزمة. تطلب اللعبة إعلانات غير مخصّصة، ولا ترسل إلى Google تقدمك أو اسمك أو معلومات تواصلك، ولا تستخدم بيانات الإعلانات لتتبّعك عبر تطبيقات الشركات الأخرى.",
+            "تعالج Google هذه المعلومات وفق سياسة الخصوصية الخاصة بها وشروطها للشركاء الذين يستخدمون خدماتها الإعلانية. ويمكنك الاطلاع عليهما في صفحات الخصوصية لدى Google ‏(policies.google.com)."
+          ],
+          "items": []
+        },
+        {
+          "id": "ad-choices",
+          "title": "الموافقة وخيارات خصوصية الإعلانات",
+          "paragraphs": [
+            "في المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا، تطلب رسالة الموافقة من Google اختيارك قبل طلب الإعلانات، ويمكنك الرفض. وحيث تنطبق قوانين الخصوصية في الولايات الأمريكية، تتيح لك رسالة Google إلغاء الاشتراك في بيع المعلومات الشخصية أو مشاركتها.",
+            "يمكنك مراجعة اختيارك أو تغييره في أي وقت من الإعدادات ← الخصوصية والمساعدة ← خيارات خصوصية الإعلانات، حيث يكون هذا الخيار مطلوباً في منطقتك. وإذا كنت لا ترغب في مشاهدة الإعلانات، فلا تضغط على زر مشاهدة الإعلان؛ ولن تتأثر بقية اللعبة."
           ],
           "items": []
         }
@@ -596,7 +633,7 @@
           "id": "agreement",
           "title": "عن هذه الشروط",
           "paragraphs": [
-            "تنطبق هذه الشروط على حديقة الجواهر بالإصدار 1.8.0 وصفحات معلوماتها، المقدّمة من GemGarden. تاريخ السريان: 2026-10-19. اقرأ سياسة الخصوصية لمعرفة كيفية التعامل مع البيانات.",
+            "تنطبق هذه الشروط على حديقة الجواهر بالإصدار 1.8.0 وصفحات معلوماتها، المقدّمة من GemGarden. تاريخ السريان: 2026-12-05. اقرأ سياسة الخصوصية لمعرفة كيفية التعامل مع البيانات.",
             "استخدم اللعبة وفق القانون المنطبق وشروط المتجر الذي حصلت عليها منه. إذا لم تستطع الموافقة على هذه الشروط، فلا تستخدم اللعبة. لا يلغي أي نص هنا حقوقاً لا يسمح القانون باستبعادها."
           ],
           "items": []
@@ -615,7 +652,7 @@
           "id": "audience",
           "title": "من يمكنه اللعب",
           "paragraphs": [
-            "تستهدف Gem Garden جمهوراً واسعاً من جميع الأعمار، بما في ذلك الأطفال والعائلات. قد يحتاج الأطفال الأصغر سناً إلى مساعدة ولي الأمر في القراءة والتخطيط لحل الألغاز. لم تُمنح اللعبة تصنيفات عمرية من المتاجر بعد؛ وسيعكس التصنيف المعروض في كل متجر مراجعة المحتوى والقواعد الإقليمية.",
+            "Gem Garden مخصّصة للاعبين بعمر 13 عاماً فأكثر، وتصنيفها في App Store هو ‎13+‎. وهي غير موجّهة إلى الأطفال. لا تتضمن الألغاز عنفاً أو موضوعات للبالغين، وتقتصر الإعلانات الاختيارية على المحتوى المصنّف للمراهقين.",
             "إذا لم تكن مخوّلاً قانونياً للموافقة على هذه الشروط بنفسك، فيجب أن يراجع ولي أمرك استخدامها ويوافق عليه حيث يقتضي القانون ذلك."
           ],
           "items": []
@@ -625,8 +662,8 @@
           "title": "التقدم والعناصر الافتراضية",
           "paragraphs": [
             "العملات والبلورات والقلوب والأدوات والنجوم والإنجازات عناصر للعب. وهي ليست أموالاً، ولا يمكن استبدالها بنقود أو تداولها خارج اللعبة.",
-            "يستخدم المتجر الحالي عملة داخل اللعبة فقط. المشتريات بالأموال الحقيقية والاشتراكات والإعلانات المقدّمة من الشبكات معطّلة. ومحاكاة المكافآت في إصدارات التطوير ميزة اختبار وليست عرضاً مدفوعاً.",
-            "يُحفظ التقدم محلياً في هذا الإصدار. وقد تؤثر إزالة بيانات التطبيق أو فقدان الجهاز أو استعادة نسخة احتياطية مختلفة في التقدم؛ فلا توجد خدمة استعادة سحابية يديرها الناشر في الإصدار غير المتصل."
+            "يستخدم المتجر عملة داخل اللعبة فقط؛ ولا توجد مشتريات بالأموال الحقيقية أو اشتراكات. ويمكنك اختيار مشاهدة إعلان فيديو بمكافأة للحصول على أداة مساعدة أو حركات إضافية. تعتمد المكافأة على اكتمال الإعلان لدى شبكة الإعلانات، وقد لا تتوفر الإعلانات دائماً.",
+            "يُحفظ التقدم محلياً في هذا الإصدار. وقد تؤثر إزالة بيانات التطبيق أو فقدان الجهاز أو استعادة نسخة احتياطية مختلفة في التقدم؛ فلا توجد خدمة استعادة سحابية يديرها الناشر."
           ],
           "items": []
         },
@@ -713,8 +750,8 @@
           "id": "lives",
           "title": "القلوب والمكافآت والأدوات",
           "paragraphs": [
-            "تتجدد القلوب مع الوقت حتى الحد الأقصى البالغ خمسة. ويعني مؤشر القلوب الممتلئة أنك لا تحتاج إلى تعبئة أخرى. يستخدم المتجر عملة داخل اللعبة في هذا الإصدار.",
-            "اضغط على الأداة المحددة مرة أخرى لإلغاء تحديدها. عندما لا يتوفر مزوّد للمكافآت، لا يُعرض إعلان فعلي. وقد تستخدم إصدارات التطوير محاكاة واضحة مدتها ثلاث ثوانٍ للاختبار."
+            "تتجدد القلوب مع الوقت حتى الحد الأقصى البالغ خمسة. ويعني مؤشر القلوب الممتلئة أنك لا تحتاج إلى تعبئة أخرى. يستخدم المتجر عملة داخل اللعبة.",
+            "اضغط على الأداة المحددة مرة أخرى لإلغاء تحديدها. عند نفاد أداة يمكنك اختيار مشاهدة إعلان بمكافأة للحصول عليها. وإذا لم يتوفر إعلان (مثلاً دون اتصال بالإنترنت أو قبل الرد على رسالة الموافقة)، تخبرك اللعبة بذلك دون أي خصم. وتوجد خيارات خصوصية الإعلانات في الإعدادات ← الخصوصية والمساعدة حيث تتطلبها منطقتك."
           ],
           "items": []
         },
@@ -830,8 +867,7 @@
           "id": "unity",
           "title": "محرك Unity وحزمه",
           "paragraphs": [
-            "تستخدم اللعبة محرك Unity وحزمتي uGUI و2D Sprite وفق شروط Unity المنطبقة. أما NUnit وUnity Test Framework فهما من أدوات التطوير والاختبار، وليستا ميزتين للاعب.",
-            "تتوفر حزم Unity Authentication وLeaderboards وFriends وServices Core وWire الاختيارية لميزات مستقبلية تُضبط عبر الإنترنت. وتبقى معطّلة في الإصدار الحالي. تُحفظ إشعارات الحزم ذات الصلة ضمن المشروع."
+            "تستخدم اللعبة محرك Unity وحزمتي uGUI و2D Sprite وفق شروط Unity المنطبقة. أما NUnit وUnity Test Framework فهما من أدوات التطوير والاختبار، وليستا ميزتين للاعب."
           ],
           "items": []
         },
@@ -855,10 +891,10 @@
         },
         {
           "id": "platforms",
-          "title": "المنصات والخدمات الاختيارية",
+          "title": "المنصات والخدمات",
           "paragraphs": [
-            "يستخدم Game Center إطار النظام الخاص بـApple، وتستخدم نسختا Android وiOS واجهات المنصتين. ولا تعني هذه الإشارات اعتماد اللعبة من Apple أو Google أو Unity.",
-            "العمل على خادم Firebase اختياري ومعطّل. ولا تفعّل اللعبة الحالية Firebase Analytics أو Crashlytics أو الإعلانات الفعلية أو المشتريات بالأموال الحقيقية. وتخضع خدمات الأطراف الأخرى لشروطها عند تفعيلها في إصدار يخضع لمراجعة مستقلة."
+            "تستخدم نسختا Android وiOS واجهات المنصتين. وتستخدم الإعلانات الاختيارية بمكافأة حزمة Google Mobile Ads ومنصة Google لرسائل المستخدمين وفق شروط Google. ولا تعني هذه الإشارات اعتماد اللعبة من Apple أو Google أو Unity.",
+            "لا تفعّل اللعبة الحالية Firebase أو Firebase Analytics أو Crashlytics أو Game Center أو الترتيب عبر الإنترنت أو المشتريات بالأموال الحقيقية."
           ],
           "items": []
         }

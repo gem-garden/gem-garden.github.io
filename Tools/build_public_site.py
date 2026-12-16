@@ -27,7 +27,9 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "PublicSite"
 PAGE_IDS = ("home", "privacy", "terms", "support", "account-deletion", "credits")
 LANGUAGES = ("en", "ar")
-PROFILES = ("offline-default", "firebase-rankings")
+PROFILES = ("offline-default", "firebase-rankings", "offline-ads")
+OVERLAYS = {"firebase-rankings": "firebase-rankings.json", "offline-ads": "offline-ads.json"}
+ADMOB_PUBLISHER = re.compile(r"pub-[0-9]{16}")
 SERVICE_NAMES = ("unityGamingServices", "gameCenter", "firebase", "analytics", "crashUploads", "rewardedAds", "inAppPurchases")
 FIREBASE_CHECKS = ("nativeConfiguration", "deployment", "appCheck", "deletionWorkflow", "retention", "platformLogs", "backups", "inactiveAccounts", "externalDeletion")
 TOKENS = {"appVersion", "publisherName", "effectiveDate", "supportContact", "supportRetention", "hostingStatement", "audienceStatement", "jurisdiction", "governingLaw", "firebaseRegion", "firebaseLogs", "firebaseBackups", "firebaseInactiveAccounts", "firebaseDeletionResponse"}
@@ -98,7 +100,7 @@ def validate_config(config):
         errors.append("publisher.schemaVersion must be 1")
     profile = config.get("releaseProfile")
     if profile not in PROFILES:
-        errors.append("releaseProfile must be offline-default or firebase-rankings")
+        errors.append("releaseProfile must be offline-default, firebase-rankings or offline-ads")
     for field in ("appVersion", "publisherName", "audienceStatementEn", "audienceStatementAr", "hostingProvider", "hostingDescriptionEn", "hostingDescriptionAr"):
         if placeholder(config.get(field)):
             errors.append(f"{field} is required and must not be a placeholder")
@@ -156,11 +158,17 @@ def validate_config(config):
         errors.append("reviewed must be true after publisher release-facts review; this does not certify legal approval")
     services = config.get("services", {})
     for name in SERVICE_NAMES:
-        expected = name == "firebase" and profile == "firebase-rankings"
+        expected = (name == "firebase" and profile == "firebase-rankings") or (name == "rewardedAds" and profile == "offline-ads")
         if services.get(name) is not expected:
             errors.append(f"services.{name} must be {str(expected).lower()} for {profile}")
     if profile == "firebase-rankings":
         errors.extend(validate_firebase_config(config.get("firebase", {})))
+    if profile == "offline-ads":
+        # Teen (13+) non-personalised AdMob rewarded ads; app-ads.txt names the AdMob publisher.
+        if config.get("childrenAudience") is not False or not isinstance(config.get("minimumAge"), int) or config.get("minimumAge") < 13:
+            errors.append("offline-ads requires a 13+ audience that is not directed to children")
+        if not ADMOB_PUBLISHER.fullmatch(str(config.get("adMobPublisherId", ""))):
+            errors.append("adMobPublisherId must be the AdMob publisher ID (pub- followed by 16 digits) for app-ads.txt")
     stores = config.get("storeLinks", {})
     for name, allowed_host in (("appStore", "apps.apple.com"), ("googlePlay", "play.google.com")):
         value = stores.get(name, "")
@@ -224,19 +232,19 @@ def load_content(profile="offline-default"):
     validate_content(content)
     if profile == "offline-default":
         return content
-    overlay = read_json(SITE / "content/firebase-rankings.json")
+    overlay = read_json(SITE / "content" / OVERLAYS[profile])
     if overlay.get("schemaVersion") != 1 or overlay.get("releaseProfile") != profile or set(overlay.get("locales", {})) != set(LANGUAGES):
-        raise ValidationError("Firebase policy overlay schema/profile/locales are invalid")
+        raise ValidationError("Policy overlay schema/profile/locales are invalid")
     content["releaseProfile"] = profile
     for language in LANGUAGES:
         locale = content["locales"][language]
         patch = overlay["locales"][language]
         if set(patch) - {"ui", "pages"} or set(patch.get("ui", {})) - set(locale["ui"]):
-            raise ValidationError("Firebase policy overlay has an unknown locale/UI key")
+            raise ValidationError("Policy overlay has an unknown locale/UI key")
         locale["ui"].update(patch.get("ui", {}))
         for page_id, changes in patch.get("pages", {}).items():
             if page_id not in PAGE_IDS or set(changes) - {"title", "summary", "replaceSections", "appendSections"}:
-                raise ValidationError("Firebase policy overlay has an unknown page or operation")
+                raise ValidationError("Policy overlay has an unknown page or operation")
             page = locale["pages"][page_id]
             for field in ("title", "summary"):
                 if field in changes:
@@ -244,10 +252,10 @@ def load_content(profile="offline-default"):
             by_id = {s["id"]: i for i, s in enumerate(page["sections"])}
             replacements = changes.get("replaceSections", [])
             if len({s.get("id") for s in replacements}) != len(replacements):
-                raise ValidationError("Firebase policy overlay repeats a replacement section")
+                raise ValidationError("Policy overlay repeats a replacement section")
             for section in replacements:
                 if section.get("id") not in by_id:
-                    raise ValidationError("Firebase policy overlay cannot replace an unknown section")
+                    raise ValidationError("Policy overlay cannot replace an unknown section")
                 page["sections"][by_id[section["id"]]] = copy.deepcopy(section)
             page["sections"].extend(copy.deepcopy(changes.get("appendSections", [])))
     validate_content(content)
@@ -365,6 +373,17 @@ def runtime_profile_errors(profile="offline-default", config=None):
             settings = read_json(path)
             if settings.get("enabled") is True and not (profile == "firebase-rankings" and path.name == "firebase-backend.json"):
                 errors.append(f"Runtime {path.name} enabled but public policy is {profile}")
+    monetization_path = data / "monetization.json"
+    # The standalone public-site repository has no game runtime; the game repository always does.
+    monetization = read_json(monetization_path) if monetization_path.is_file() else None
+    if monetization is None:
+        pass
+    elif monetization.get("purchasesEnabled"):
+        errors.append(f"Runtime purchases enabled but no public policy profile covers them ({profile})")
+    if monetization is not None and bool(monetization.get("rewardedAdsEnabled")) != (profile == "offline-ads"):
+        errors.append(f"Runtime rewarded ads must be enabled exactly for the offline-ads profile (policy is {profile})")
+    if monetization is not None and profile == "offline-ads" and (monetization.get("childDirected") is not False or monetization.get("personalizedAds") or monetization.get("trackingEnabled") or monetization.get("mediationEnabled")):
+        errors.append("offline-ads runtime must be 13+, non-personalised, untracked and unmediated")
     if profile == "firebase-rankings":
         settings = (config or {}).get("firebase", {})
         if not isinstance(settings, dict):
@@ -652,6 +671,11 @@ def build_site(config_path=SITE/"publisher.json", output_dir=SITE/"dist", genera
     (output/"_headers").write_text("\n".join(header_lines)+"\n",encoding="utf-8")
     robots="User-agent: *\nDisallow: /\n" if is_draft else "User-agent: *\nAllow: /\nSitemap: "+values["_base"]+"/sitemap.xml\n"
     (output/"robots.txt").write_text(robots,encoding="utf-8")
+    if config.get("releaseProfile")=="offline-ads" and ADMOB_PUBLISHER.fullmatch(str(config.get("adMobPublisherId",""))):
+        # Google's authorized-sellers line for AdMob, served from the developer website root.
+        (output/"app-ads.txt").write_text(f"google.com, {config['adMobPublisherId']}, DIRECT, f08c47fec0942fa0\n",encoding="utf-8")
+    elif (output/"app-ads.txt").exists():
+        (output/"app-ads.txt").unlink()
     if not is_draft:
         sitemap=ET.Element("urlset",xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
         for loc in [values["_base"]+"/"]+[v["url"] for v in links["links"]]:ET.SubElement(ET.SubElement(sitemap,"url"),"loc").text=loc

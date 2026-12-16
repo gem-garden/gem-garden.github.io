@@ -155,12 +155,13 @@ class RetentionModeValidationTests(unittest.TestCase):
         config["verified"]["childrenSafeguards"] = False
         self.assertTrue(any("childrenSafeguards" in error for error in BUILDER.validate_config(config)))
 
-    def test_current_all_ages_publisher_keeps_the_offline_services_matrix(self):
+    def test_current_publisher_is_13_plus_with_only_rewarded_ads(self):
         config = SHARED.read_json(SHARED.SITE / "publisher.json")
-        self.assertEqual("offline-default", config["releaseProfile"])
-        self.assertEqual(0, config["minimumAge"])
-        self.assertIs(True, config["childrenAudience"])
-        self.assertEqual({name: False for name in SHARED.SERVICE_NAMES}, config["services"])
+        self.assertEqual("offline-ads", config["releaseProfile"])
+        self.assertEqual(13, config["minimumAge"])
+        self.assertIs(False, config["childrenAudience"])
+        self.assertEqual({name: name == "rewardedAds" for name in SHARED.SERVICE_NAMES}, config["services"])
+        self.assertEqual([], BUILDER.validate_config(config))
 
 
 class RetentionModeRenderingTests(unittest.TestCase):
@@ -187,7 +188,8 @@ class RetentionModeRenderingTests(unittest.TestCase):
             config_path = SHARED.write_config_fixture(root, config)
             output = root / "site"
             generated = root / "generated"
-            report = BUILDER.build_site(config_path, output, generated, release=True)
+            with SHARED.offline_runtime_root(root / "runtime"):
+                report = BUILDER.build_site(config_path, output, generated, release=True)
             self.assertFalse(report["isDraft"])
             self.assertEqual([], report["releaseBlockers"])
             bundle = SHARED.read_json(generated / "legal-documents.json")
