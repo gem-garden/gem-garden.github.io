@@ -60,7 +60,7 @@
           "id": "scope",
           "title": "Who this policy covers",
           "paragraphs": [
-            "This policy describes Gem Garden 1.8.0, published by GemGarden, and these public information pages. Effective date: 2026-12-05.",
+            "This policy describes Gem Garden 1.0.0, published by GemGarden, and these public information pages. Effective date: 2026-12-05.",
             "This version plays offline and does not require registration. It includes optional rewarded video ads from Google AdMob. It does not activate Unity Gaming Services, Game Center, Firebase, analytics uploads, crash uploads or in-app purchases."
           ],
           "items": []
@@ -186,7 +186,7 @@
           "id": "agreement",
           "title": "About these terms",
           "paragraphs": [
-            "These terms apply to Gem Garden 1.8.0 and its information pages, provided by GemGarden. Effective date: 2026-12-05. Read the Privacy policy for data handling.",
+            "These terms apply to Gem Garden 1.0.0 and its information pages, provided by GemGarden. Effective date: 2026-12-05. Read the Privacy policy for data handling.",
             "Use the game in accordance with applicable law and the terms of the store through which you obtained it. If you cannot agree to these terms, do not use the game. Nothing here removes rights that the law does not allow us to exclude."
           ],
           "items": []
@@ -507,7 +507,7 @@
           "id": "scope",
           "title": "نطاق هذه السياسة",
           "paragraphs": [
-            "تصف هذه السياسة لعبة حديقة الجواهر بالإصدار 1.8.0، التي ينشرها GemGarden، وصفحات المعلومات هذه. تاريخ السريان: 2026-12-05.",
+            "تصف هذه السياسة لعبة حديقة الجواهر بالإصدار 1.0.0، التي ينشرها GemGarden، وصفحات المعلومات هذه. تاريخ السريان: 2026-12-05.",
             "يعمل هذا الإصدار دون اتصال ولا يتطلب التسجيل. ويتضمن إعلانات فيديو اختيارية بمكافأة من Google AdMob. ولا يفعّل Unity Gaming Services أو Game Center أو Firebase أو رفع بيانات التحليلات أو الأعطال أو المشتريات داخل التطبيق."
           ],
           "items": []
@@ -633,7 +633,7 @@
           "id": "agreement",
           "title": "عن هذه الشروط",
           "paragraphs": [
-            "تنطبق هذه الشروط على حديقة الجواهر بالإصدار 1.8.0 وصفحات معلوماتها، المقدّمة من GemGarden. تاريخ السريان: 2026-12-05. اقرأ سياسة الخصوصية لمعرفة كيفية التعامل مع البيانات.",
+            "تنطبق هذه الشروط على حديقة الجواهر بالإصدار 1.0.0 وصفحات معلوماتها، المقدّمة من GemGarden. تاريخ السريان: 2026-12-05. اقرأ سياسة الخصوصية لمعرفة كيفية التعامل مع البيانات.",
             "استخدم اللعبة وفق القانون المنطبق وشروط المتجر الذي حصلت عليها منه. إذا لم تستطع الموافقة على هذه الشروط، فلا تستخدم اللعبة. لا يلغي أي نص هنا حقوقاً لا يسمح القانون باستبعادها."
           ],
           "items": []
